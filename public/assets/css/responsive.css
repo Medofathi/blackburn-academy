@@ -1,0 +1,218 @@
+/* =============================================================
+   BLACKBURN BUSINESS ACADEMY — responsive.css
+   Full breakpoint coverage: 1400px → 1200px → 992px → 768px
+   → 576px → 400px.
+   Mobile-first corrections on top of Bootstrap's grid.
+   ============================================================= */
+
+/* ─── XL DESKTOP ≤ 1400px ──────────────────────────────────── */
+@media (max-width: 1400px) {
+
+    .hero-heading   { font-size: 3.2rem; }
+    .hero-float-badge--students { left: -4%; }
+    .hero-float-badge--cert     { left: -4%; }
+
+    .stat-number { font-size: 2.4rem; }
+}
+
+/* ─── DESKTOP ≤ 1200px ──────────────────────────────────────── */
+@media (max-width: 1200px) {
+
+    .hero-heading   { font-size: 2.8rem; }
+    .hero-subtext   { max-width: 100%; }
+
+    .hero-float-badge { min-width: 165px; padding: 10px 14px; }
+    .hero-float-badge--cert     { left: -2%; top: 4%; }
+    .hero-float-badge--students { left: -2%; bottom: 16%; }
+    .hero-float-badge--ai       { right: -2%; top: 8%; }
+    .hero-float-badge--rating   { right: -2%; bottom: 6%; }
+
+    .search-band { padding: 28px 30px; }
+}
+
+/* ─── LARGE TABLET ≤ 992px ──────────────────────────────────── */
+@media (max-width: 992px) {
+
+    /* Navbar */
+    #mainNavbar                 { padding: 12px 0; }
+    .navbar-collapse            { background: #fff; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.15); padding: 16px; margin-top: 10px; }
+    .nav-link                   { padding: 10px 14px !important; }
+    .navbar-spacer              { height: 68px; }
+
+    /* Hero */
+    .hero-section               { min-height: auto; padding: 110px 0 70px; }
+    .hero-row                   { min-height: auto; }
+    .hero-heading               { font-size: 2.4rem; }
+    .hero-stats-row             { gap: 14px; }
+    .hero-stat-number           { font-size: 1.4rem; }
+
+    /* Search band */
+    .search-band                { margin-top: -30px; padding: 24px 24px; }
+    .search-band-input-group    { flex-wrap: wrap; border-radius: 16px; }
+    .search-band-category       { width: 100%; border-right: none; border-bottom: 1px solid #e2e8f0; padding: 4px 16px; }
+    .search-band-divider        { display: none !important; }
+    .search-band-text           { width: 100%; padding: 12px 16px; }
+    .search-band-btn            { width: 100%; border-radius: 12px !important; margin: 8px; justify-content: center; }
+
+    /* Statistics */
+    .stats-trust-bar            { flex-direction: column; gap: 12px; }
+    .stats-trust-sep            { display: none; }
+    .stats-trust-item           { justify-content: center; }
+
+    /* Footer CTA */
+    .fcta-action-box            { align-items: flex-start; }
+    .fcta-btn-primary,
+    .fcta-btn-outline           { max-width: 100%; }
+
+    /* Section spacing */
+    section                     { padding: 70px 0; }
+}
+
+/* ─── TABLET ≤ 768px ────────────────────────────────────────── */
+@media (max-width: 768px) {
+
+    /* Typography */
+    .section-heading            { font-size: 1.75rem; }
+    .section-subtext            { font-size: .95rem; }
+
+    /* Hero */
+    .hero-heading               { font-size: 2.1rem; }
+    .hero-search-wrapper        { flex-wrap: wrap; border-radius: 16px; padding: 10px; gap: 8px; }
+    .hero-search-icon           { display: none; }
+    .hero-search-input          { width: 100%; padding: 10px 14px; border-radius: 10px; background: #f8fafc; border: 1px solid #e2e8f0; }
+    .hero-search-btn            { width: 100%; border-radius: 10px !important; padding: 12px; }
+    .hero-stats-row             { gap: 10px; }
+    .hero-stat-divider          { display: none; }
+    .hero-stat                  { text-align: left; }
+
+    /* Search section */
+    .search-category-tabs       { gap: 6px; }
+    .search-cat-tab             { font-size: .78rem; padding: 6px 12px; }
+
+    /* Stats section */
+    .stats-section-title        { font-size: 1.6rem; }
+    .stat-card                  { padding: 28px 18px; }
+    .stat-number                { font-size: 2.2rem; }
+
+    /* Footer CTA */
+    .fcta-heading               { font-size: 2rem; }
+    .fcta-trust-row             { gap: 12px; }
+    .fcta-social-proof          { justify-content: flex-start; }
+
+    /* Partners */
+    .partner-logo-card          { padding: 20px 16px; }
+
+    /* Course cards grid */
+    .courses-grid .col-lg-4     { max-width: 100%; flex: 0 0 100%; }
+
+    /* Learning paths */
+    .path-body                  { padding: 20px; }
+    .path-header                { padding: 24px 20px; }
+
+    /* Navbar search hidden */
+    .navbar-search-form         { display: none !important; }
+
+    /* Section spacing */
+    section                     { padding: 60px 0; }
+    .footer-section             { padding-top: 60px; }
+}
+
+/* ─── MOBILE ≤ 576px ────────────────────────────────────────── */
+@media (max-width: 576px) {
+
+    /* Base */
+    body                        { font-size: .95rem; }
+
+    /* Hero */
+    .hero-section               { padding: 90px 0 50px; }
+    .hero-heading               { font-size: 1.85rem; }
+    .hero-label                 { font-size: .72rem; padding: 6px 14px; }
+    .hero-subtext               { font-size: .92rem; }
+    .hero-suggestion-tag        { font-size: .75rem; padding: 3px 10px; }
+    .hero-stats-row             { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .hero-stat-divider          { display: none; }
+    .hero-stat-number           { font-size: 1.3rem; }
+
+    /* Search band */
+    .search-band                { margin-top: 0; border-radius: 16px; padding: 20px 16px; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+    .search-band-label          { font-size: .74rem; }
+    .search-band-select         { font-size: .85rem; min-width: 110px; padding: 10px 24px 10px 0; }
+
+    /* Statistics */
+    .stat-card                  { padding: 24px 14px; }
+    .stat-icon-ring             { width: 54px; height: 54px; font-size: 1.3rem; margin-bottom: 14px; }
+    .stat-number                { font-size: 2rem; }
+    .stat-label                 { font-size: .88rem; }
+    .stats-section-label        { font-size: .72rem; }
+    .stats-trust-bar            { padding: 16px 20px; }
+
+    /* Footer CTA */
+    .footer-cta-section         { padding: 70px 0; }
+    .fcta-heading               { font-size: 1.65rem; }
+    .fcta-trust-row             { gap: 8px; }
+    .fcta-trust-item            { font-size: .82rem; }
+    .fcta-btn-primary,
+    .fcta-btn-outline           { padding: 14px 24px; font-size: .9rem; }
+    .fcta-action-box            { width: 100%; }
+    .fcta-social-proof          { flex-wrap: wrap; gap: 10px; }
+
+    /* Partners */
+    .partner-logo-card          { padding: 18px 12px; }
+    .partner-logo-icon          { width: 44px; height: 44px; font-size: 1.25rem; }
+    .partner-logo-name          { font-size: .75rem; }
+
+    /* Cards */
+    .course-card                { border-radius: 16px; }
+    .course-card-img            { height: 170px; }
+
+    /* Newsletter */
+    .newsletter-heading         { font-size: 1.5rem; }
+    .newsletter-input,
+    .newsletter-btn             { border-radius: 10px !important; }
+    .newsletter-form .input-group { flex-direction: column; }
+
+    /* Feature boxes */
+    .feature-box                { padding: 26px 20px; }
+    .feature-box i              { font-size: 1.75rem; }
+
+    /* Section */
+    section                     { padding: 50px 0; }
+    .section-heading            { font-size: 1.55rem; }
+
+    /* Pagination */
+    .page-btn                   { width: 36px; height: 36px; font-size: .82rem; border-radius: 8px; }
+
+    /* Modal */
+    .modal-content              { border-radius: 16px; }
+    .modal-body                 { padding: 18px 20px; }
+
+    /* Flash toast */
+    .flash-wrapper              { left: 10px; right: 10px; max-width: none; }
+}
+
+/* ─── SMALL MOBILE ≤ 400px ──────────────────────────────────── */
+@media (max-width: 400px) {
+
+    .hero-heading               { font-size: 1.65rem; }
+    .hero-stats-row             { grid-template-columns: 1fr 1fr; }
+    .search-cat-tab             { padding: 5px 10px; font-size: .74rem; }
+    .stat-number                { font-size: 1.8rem; }
+    .fcta-heading               { font-size: 1.5rem; }
+    .btn-lg                     { padding: 13px 26px; font-size: .92rem; }
+    .instructor-card            { padding: 22px 14px; }
+    .pricing-card               { padding: 26px 20px; }
+    .pricing-card.featured      { transform: scale(1); }
+}
+
+/* ─── PRINT ─────────────────────────────────────────────────── */
+@media print {
+    #mainNavbar,
+    .hero-float-badge,
+    .hero-scroll-indicator,
+    .footer-cta-section,
+    .partners-section,
+    .newsletter-section { display: none !important; }
+
+    body    { font-size: 12pt; color: #000; }
+    section { padding: 20pt 0; }
+}

@@ -1,0 +1,414 @@
+.lesson-activity-card {
+    --activity-bg: #ffffff;
+    --activity-surface: #f8fafc;
+    --activity-surface-strong: #eef2f7;
+    --activity-border: #cbd5e1;
+    --activity-text: #0f172a;
+    --activity-muted: #64748b;
+    --activity-accent: #059669;
+    --activity-accent-soft: #d1fae5;
+    margin: 1.75rem 0;
+    overflow: hidden;
+    border: 1px solid var(--activity-border);
+    border-radius: 16px;
+    background: var(--activity-bg);
+    color: var(--activity-text);
+    box-shadow: 0 14px 35px rgba(15, 23, 42, .08);
+}
+
+.lesson-activity-card.is-complete {
+    border-color: rgba(5, 150, 105, .55);
+    box-shadow: 0 14px 35px rgba(5, 150, 105, .1);
+}
+
+.lesson-activity-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.15rem;
+    border-bottom: 1px solid var(--activity-border);
+    background: linear-gradient(135deg, var(--activity-surface), var(--activity-bg));
+}
+
+.lesson-activity-title-group {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    min-width: 0;
+}
+
+.lesson-activity-icon {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--activity-accent-soft);
+    color: var(--activity-accent);
+    font-size: 1.15rem;
+}
+
+.lesson-activity-eyebrow {
+    display: block;
+    margin-bottom: .15rem;
+    color: var(--activity-accent);
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.lesson-activity-header h4 {
+    margin: 0;
+    color: var(--activity-text);
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.lesson-activity-completion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    color: var(--activity-muted);
+    font-size: .7rem;
+    white-space: nowrap;
+}
+
+.lesson-activity-completion-value {
+    color: var(--activity-accent);
+    font-size: 1.1rem;
+    font-weight: 900;
+}
+
+.lesson-activity-instructions {
+    padding: 1rem 1.15rem .25rem;
+}
+
+.lesson-activity-instructions > :last-child {
+    margin-bottom: .75rem;
+}
+
+.lesson-activity-form {
+    padding: .75rem 1.15rem 1.15rem;
+}
+
+.lesson-activity-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--activity-border);
+    border-radius: 12px;
+    background: var(--activity-bg);
+}
+
+.lesson-activity-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+}
+
+.lesson-activity-table th,
+.lesson-activity-table td {
+    padding: .8rem;
+    border-right: 1px solid var(--activity-border);
+    border-bottom: 1px solid var(--activity-border);
+    vertical-align: middle;
+}
+
+.lesson-activity-table tr > :last-child {
+    border-right: 0;
+}
+
+.lesson-activity-table tbody tr:last-child > * {
+    border-bottom: 0;
+}
+
+.lesson-activity-table thead th {
+    background: var(--activity-surface-strong);
+    color: var(--activity-text);
+    font-size: .78rem;
+    font-weight: 800;
+    text-align: left;
+}
+
+.lesson-activity-prompt-column,
+.lesson-activity-prompt {
+    width: 32%;
+}
+
+.lesson-activity-prompt {
+    background: var(--activity-surface);
+    color: var(--activity-text);
+    font-size: .86rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.lesson-activity-prompt small {
+    display: block;
+    margin-top: .3rem;
+    color: var(--activity-muted);
+    font-size: .73rem;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.lesson-activity-required {
+    color: #dc2626;
+}
+
+.lesson-activity-input {
+    width: 100%;
+    min-height: 42px;
+    border: 1px solid var(--activity-border);
+    border-radius: 8px;
+    background: var(--activity-bg);
+    color: var(--activity-text);
+    padding: .58rem .7rem;
+    font-size: .84rem;
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.lesson-activity-textarea {
+    min-height: 84px;
+    resize: vertical;
+    line-height: 1.45;
+}
+
+.lesson-activity-input:focus {
+    outline: 0;
+    border-color: var(--activity-accent);
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, .14);
+}
+
+.lesson-activity-input:disabled {
+    cursor: not-allowed;
+    background: var(--activity-surface);
+    opacity: .75;
+}
+
+.lesson-activity-checkbox {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    margin: 0 auto;
+    place-items: center;
+    cursor: pointer;
+}
+
+.lesson-activity-checkbox input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.lesson-activity-checkmark {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border: 2px solid var(--activity-border);
+    border-radius: 8px;
+    background: var(--activity-bg);
+    color: transparent;
+    font-size: 1.05rem;
+    transition: .2s ease;
+}
+
+.lesson-activity-checkbox input:focus-visible + .lesson-activity-checkmark {
+    outline: 3px solid rgba(5, 150, 105, .24);
+    outline-offset: 2px;
+}
+
+.lesson-activity-checkbox input:checked + .lesson-activity-checkmark {
+    border-color: var(--activity-accent);
+    background: var(--activity-accent);
+    color: #ffffff;
+}
+
+.lesson-activity-checkbox input:disabled + .lesson-activity-checkmark {
+    cursor: not-allowed;
+    opacity: .65;
+}
+
+.lesson-activity-display {
+    display: block;
+    color: var(--activity-muted);
+    text-align: center;
+}
+
+.lesson-activity-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.lesson-activity-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+}
+
+.lesson-activity-buttons .btn {
+    min-height: 40px;
+    border-radius: 9px;
+    font-weight: 700;
+}
+
+.lesson-activity-save-meta {
+    min-width: 190px;
+    margin-left: auto;
+}
+
+.lesson-activity-status {
+    color: var(--activity-muted);
+    font-size: .76rem;
+    text-align: right;
+}
+
+.lesson-activity-status.is-success {
+    color: var(--activity-accent);
+    font-weight: 700;
+}
+
+.lesson-activity-status.is-error {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+.lesson-activity-progress-track {
+    width: 100%;
+    height: 5px;
+    margin-top: .45rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--activity-surface-strong);
+}
+
+.lesson-activity-progress-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #10b981, #059669);
+    transition: width .3s ease;
+}
+
+[data-bs-theme="dark"] .lesson-activity-card {
+    --activity-bg: #0d1117;
+    --activity-surface: #111827;
+    --activity-surface-strong: #161b22;
+    --activity-border: #30363d;
+    --activity-text: #f0f6fc;
+    --activity-muted: #8b949e;
+    --activity-accent: #34d399;
+    --activity-accent-soft: rgba(16, 185, 129, .14);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, .25);
+}
+
+@media (max-width: 767.98px) {
+    .lesson-activity-header,
+    .lesson-activity-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .lesson-activity-completion {
+        align-items: flex-start;
+    }
+
+    .lesson-activity-form,
+    .lesson-activity-instructions {
+        padding-left: .85rem;
+        padding-right: .85rem;
+    }
+
+    .lesson-activity-table-wrap {
+        overflow: visible;
+        border: 0;
+        background: transparent;
+    }
+
+    .lesson-activity-table,
+    .lesson-activity-table tbody,
+    .lesson-activity-table tr,
+    .lesson-activity-table th,
+    .lesson-activity-table td {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .lesson-activity-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+
+    .lesson-activity-table tbody {
+        display: grid;
+        gap: .85rem;
+    }
+
+    .lesson-activity-table tr {
+        overflow: hidden;
+        border: 1px solid var(--activity-border);
+        border-radius: 12px;
+        background: var(--activity-bg);
+    }
+
+    .lesson-activity-table th,
+    .lesson-activity-table td {
+        border-right: 0;
+        border-bottom: 1px solid var(--activity-border);
+    }
+
+    .lesson-activity-table tr > :last-child {
+        border-bottom: 0;
+    }
+
+    .lesson-activity-prompt {
+        padding: .8rem .9rem;
+        background: var(--activity-surface-strong);
+        font-size: .9rem;
+    }
+
+    .lesson-activity-table td {
+        position: relative;
+        padding: 2.1rem .9rem .85rem;
+    }
+
+    .lesson-activity-table td::before {
+        position: absolute;
+        top: .55rem;
+        left: .9rem;
+        color: var(--activity-muted);
+        content: attr(data-label);
+        font-size: .67rem;
+        font-weight: 800;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+    }
+
+    .lesson-activity-checkbox {
+        margin: 0;
+    }
+
+    .lesson-activity-save-meta {
+        width: 100%;
+        min-width: 0;
+        margin-left: 0;
+    }
+
+    .lesson-activity-status {
+        text-align: left;
+    }
+}

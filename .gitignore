@@ -1,0 +1,66 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies and local environments
+/vendor/
+/node_modules/
+/.venv/
+venv/
+
+# Python, test, and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime files
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/cache/*
+!/storage/cache/.gitkeep
+/storage/sessions/*
+!/storage/sessions/.gitkeep
+*.log
+
+# Future runtime uploads are ignored by default. The initial website media is
+# intentionally force-added to the release snapshot.
+/public/assets/uploads/*
+/public/uploads/*
+
+# Local database copies and exports
+/*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+/database/backups/
+
+# Generated release and test artifacts
+/release/
+*.zip
+*.tar
+*.tar.gz
+*.patch
+SHA256SUMS.txt
+/tests/*_report.json
+/tests/visuals/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~

@@ -1,0 +1,26 @@
+Options -Indexes
+RewriteEngine On
+
+# Block dotfiles such as .env while allowing the rewrite file itself to operate.
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Never serve database exports, logs, credentials, backups, or private keys.
+<FilesMatch "\.(?:env|sql|sqlite|db|dump|log|ini|bak|key|pem|p12|pfx)$">
+    Require all denied
+</FilesMatch>
+
+# Internal application source and operational directories are not public assets.
+RewriteRule ^(?:app|config|database|docs|resources|routes|storage|tests|tools|vendor)(?:/|$) - [F,L,NC]
+
+# Migration, seeding, verification, and maintenance entry points are CLI-only.
+RewriteRule ^(?:run|seed|verify|create)-[^/]*\.php$ - [F,L,NC]
+
+# Serve real public files and directories directly.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route all remaining requests through the root front controller, which forwards
+# to public/index.php.
+RewriteRule ^(.*)$ index.php [QSA,L]

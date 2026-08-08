@@ -1,0 +1,51 @@
+/* Curriculum Builder Styles */
+
+.module-card {
+    transition: background-color 0.2s ease;
+}
+
+.module-drag-handle {
+    cursor: grab;
+    user-select: none;
+}
+
+.module-drag-handle:active {
+    cursor: grabbing;
+}
+
+.lesson-card {
+    transition: all 0.2s ease;
+    cursor: grab;
+}
+
+.lesson-card.sortable-ghost {
+    opacity: 0.5;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.block-item {
+    cursor: grab;
+    transition: all 0.2s ease;
+}
+
+.block-item.sortable-ghost {
+    opacity: 0.5;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+    cursor: pointer;
+}
+
+.btn:hover {
+    transition: all 0.15s ease;
+}
+
+/* Ensure proper spacing for list items */
+.list-group-item {
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.list-group-item:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+}

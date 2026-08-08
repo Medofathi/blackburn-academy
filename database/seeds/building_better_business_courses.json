@@ -1,0 +1,1060 @@
+{
+  "program": "Building Better Businesses",
+  "source": "Building Better Businesses Workbook, Blackburn Accounting, 2020",
+  "course_count": 4,
+  "lesson_count": 24,
+  "quiz_count": 4,
+  "question_count": 40,
+  "activity_block_count": 1,
+  "courses": [
+    {
+      "title": "Know Your Business and Set Its Direction",
+      "slug": "building-better-business-strategy-direction",
+      "subtitle": "Know your current position, define your future direction, and choose focused priorities.",
+      "description": "A business is easier to improve when its owner or manager can describe three things clearly: where it is now, where it is going, and what matters most next. This course guides you through that process. You will define the purpose of the business, examine customers and market demand, describe your ideal customer, write a vision, complete a practical SWOT analysis, and select three priorities for the next 90 days. The sequence is adapted from the strategy, planning, motivation, and strategic-direction activities in the supplied *Building Better Businesses Workbook*.[1]\n\nCourse outcome: You will finish with a one-page direction statement that connects your purpose, customers, vision, analysis, and immediate priorities.",
+      "category": "Business Management",
+      "level": "Beginner",
+      "duration": "90–120 minutes",
+      "language": "English",
+      "price": 0,
+      "status": "published",
+      "featured": false,
+      "certificate_enabled": true,
+      "learning_outcomes": [
+        "Describe your business’s current and desired future position",
+        "Distinguish current, future, and ideal customers",
+        "Identify customer needs and influences on demand",
+        "Write a clear vision statement",
+        "Complete a useful SWOT analysis",
+        "Choose focused strategic priorities",
+        "And recognise personal barriers that may interfere with execution"
+      ],
+      "target_audience": "Business owners, managers, team leaders, and aspiring entrepreneurs who need a practical strategic direction.",
+      "requirements": "No prior business qualification is required. Bring information about a real or planned business and be ready to complete practical worksheets.",
+      "sort_order": 101,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Understand Your Business Today",
+          "slug": "understand-your-business-today",
+          "description": "The purpose of a business is more than a description of what it sells. A useful purpose statement explains why the business exists, whom it serves, and what useful result it creates. The workbook asks learners to consider the purpose of their business before planning growth because priorities become clearer when they are connected to a reason for operating.[1]",
+          "content_html": "<h2>1.1 Begin with purpose</h2>\n<p>The purpose of a business is more than a description of what it sells. A useful purpose statement explains <strong>why the business exists, whom it serves, and what useful result it creates</strong>. The workbook asks learners to consider the purpose of their business before planning growth because priorities become clearer when they are connected to a reason for operating.[1]</p>\n<p>Use this sentence frame:</p>\n<blockquote>\n<p><strong>We exist to help [customer group] achieve or experience [valuable result] by providing [product, service, or approach].</strong></p>\n</blockquote>\n<p>For example, a bookkeeping practice might write: “We exist to help local small-business owners understand and control their finances by providing accurate, timely bookkeeping and practical monthly guidance.” The statement identifies a customer, a result, and a means of delivering that result.</p>\n<h3>Activity 1A: Draft your purpose statement</h3>\n<table>\n<thead>\n<tr>\n<th>Prompt</th>\n<th>Your response</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Who benefits from this business?</td>\n<td></td>\n</tr>\n<tr>\n<td>What problem do we solve or what result do we create?</td>\n<td></td>\n</tr>\n<tr>\n<td>What do we provide or do especially well?</td>\n<td></td>\n</tr>\n<tr>\n<td>Draft purpose statement</td>\n<td></td>\n</tr>\n<tr>\n<td>Revised purpose statement in 25 words or fewer</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Read the final sentence aloud. If a team member or customer would not understand it, simplify it.</p>\n<h2>1.2 Create a current-state snapshot</h2>\n<p>A strategy should begin with facts rather than assumptions. The workbook’s business snapshot asks owners to examine turnover, profit, employees, transactions, customers, services, and products.[1] Exact numbers are preferable, but a sound estimate is better than leaving a gap.</p>\n<h3>Activity 1B: Business snapshot</h3>\n<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>Current position</th>\n<th>Desired position in 12 months</th>\n<th>Evidence or data source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Annual or monthly turnover</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Profit or operating surplus</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Number of employees or regular contributors</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Number of sales transactions</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Number of active customers</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Main products</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Main services</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Owner’s average weekly workload</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>One operational strength</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>One recurring problem</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Now finish this sentence: <strong>“The most important gap between today and 12 months from now is…”</strong></p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 2,
+          "title": "Understand Customers and Demand",
+          "slug": "understand-customers-and-demand",
+          "description": "A current customer already buys from you. A future customer is a group you may serve later. An ideal customer is one whose needs, behaviour, and value align with the direction of the business. These categories may overlap, but they are not identical.",
+          "content_html": "<h2>2.1 Separate current, future, and ideal customers</h2>\n<p>A current customer already buys from you. A future customer is a group you may serve later. An ideal customer is one whose needs, behaviour, and value align with the direction of the business. These categories may overlap, but they are not identical.</p>\n<p>The workbook encourages owners to describe customer industries, locations, needs, and future changes. It also considers customer quality through factors such as alignment, payment experience, referral source, upside potential, economic profitability, and emotional profitability.[1] The last factor matters because a customer can be financially valuable yet consume disproportionate time, energy, or goodwill.</p>\n<h3>Activity 2A: Customer and demand map</h3>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Current customers</th>\n<th>Future or desired customers</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Who are they?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Where are they located?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>What problem or goal brings them to us?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>What do they value most?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>How do they find or choose us?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Why might they stop buying?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>What evidence supports these answers?</td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Customer needs should be identified through observable evidence where possible. Useful evidence can include customer questions, complaints, sales conversations, repeat purchases, lost-sale reasons, reviews, referrals, and direct interviews.</p>\n<h2>2.2 Scan the forces that shape demand</h2>\n<p>Demand changes because the environment changes. The workbook prompts learners to consider technology, government, regulation, location, competition, and other market trends.[1] Add customer behaviour, supplier conditions, and economic pressures when relevant.</p>\n<h3>Activity 2B: Demand-influence scan</h3>\n<table>\n<thead>\n<tr>\n<th>Influence</th>\n<th>What is changing?</th>\n<th>Possible effect on customers</th>\n<th>Response worth considering</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Technology</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Government or regulation</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Economic conditions</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Location or access</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Competitors or substitutes</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Customer preferences</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Suppliers or capacity</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Other</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Circle the two influences that could have the greatest effect during the next 12 months.</p>\n<h2>2.3 Score customer fit</h2>\n<p>Choose up to five significant customers or customer types. Rate each from <strong>1 (poor)</strong> to <strong>5 (excellent)</strong>. If you do not know, enter “?” rather than inventing a score.</p>\n<table>\n<thead>\n<tr>\n<th>Customer or segment</th>\n<th style=\"text-align: right;\">Directional fit</th>\n<th style=\"text-align: right;\">Payment experience</th>\n<th style=\"text-align: right;\">Referral value</th>\n<th style=\"text-align: right;\">Upside potential</th>\n<th style=\"text-align: right;\">Economic profitability</th>\n<th style=\"text-align: right;\">Emotional profitability</th>\n<th style=\"text-align: right;\">Average</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td>2.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td>3.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td>4.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td>5.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 2C: Define the ideal customer</h3>\n<p>Complete the profile using your highest-value evidence, not only your largest current account.</p>\n<table>\n<thead>\n<tr>\n<th>Profile element</th>\n<th>Ideal-customer description</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Industry, life stage, or customer type</td>\n<td></td>\n</tr>\n<tr>\n<td>Location or service area</td>\n<td></td>\n</tr>\n<tr>\n<td>Main need or desired result</td>\n<td></td>\n</tr>\n<tr>\n<td>Buying priorities</td>\n<td></td>\n</tr>\n<tr>\n<td>Behaviours that make the relationship work</td>\n<td></td>\n</tr>\n<tr>\n<td>Minimum acceptable profitability</td>\n<td></td>\n</tr>\n<tr>\n<td>Referral or growth potential</td>\n<td></td>\n</tr>\n<tr>\n<td>Warning signs of poor fit</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Finish with one sentence: <strong>“Our ideal customer is…”</strong></p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": [
+            {
+              "seed_key": "customer-demand-map",
+              "type": "activity_table",
+              "title": "Activity 2A: Customer and demand map",
+              "content_html": "<p>Describe your current and future customers using observable evidence. Tick <strong>Evidence checked</strong> when you have customer conversations, sales data, feedback, reviews, or another reliable source for that row.</p>",
+              "status": "published",
+              "icon": "bi-table",
+              "sort_order": 10,
+              "settings": {
+                "version": 1,
+                "seed_key": "customer-demand-map",
+                "placement_heading": "Activity 2A: Customer and demand map",
+                "prompt_header": "Question",
+                "columns": [
+                  {
+                    "id": "current_customers",
+                    "label": "Current customers",
+                    "type": "textarea",
+                    "required": true,
+                    "placeholder": "Describe your current customers",
+                    "width": "lg"
+                  },
+                  {
+                    "id": "future_customers",
+                    "label": "Future or desired customers",
+                    "type": "textarea",
+                    "required": true,
+                    "placeholder": "Describe future or desired customers",
+                    "width": "lg"
+                  },
+                  {
+                    "id": "evidence_checked",
+                    "label": "Evidence checked",
+                    "type": "checkbox",
+                    "required": false,
+                    "placeholder": "",
+                    "width": "sm"
+                  }
+                ],
+                "rows": [
+                  {
+                    "id": "who",
+                    "prompt": "Who are they?",
+                    "help": ""
+                  },
+                  {
+                    "id": "location",
+                    "prompt": "Where are they located?",
+                    "help": ""
+                  },
+                  {
+                    "id": "problem_goal",
+                    "prompt": "What problem or goal brings them to us?",
+                    "help": ""
+                  },
+                  {
+                    "id": "value",
+                    "prompt": "What do they value most?",
+                    "help": ""
+                  },
+                  {
+                    "id": "discovery",
+                    "prompt": "How do they find or choose us?",
+                    "help": ""
+                  },
+                  {
+                    "id": "stop_buying",
+                    "prompt": "Why might they stop buying?",
+                    "help": ""
+                  },
+                  {
+                    "id": "evidence",
+                    "prompt": "What evidence supports these answers?",
+                    "help": "Use facts rather than assumptions where possible."
+                  }
+                ],
+                "save_button": {
+                  "label": "Save Customer Map",
+                  "style": "success",
+                  "icon": "bi-check2-circle"
+                },
+                "reset_button": {
+                  "enabled": true,
+                  "label": "Clear Map",
+                  "style": "outline-secondary",
+                  "icon": "bi-arrow-counterclockwise"
+                },
+                "show_completion": true,
+                "success_message": "Your customer and demand map has been saved."
+              }
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Write a Vision That Guides Decisions",
+          "slug": "write-a-vision-that-guides-decisions",
+          "description": "A vision describes the future business you intend to create. The workbook recommends projecting five to ten years into the future, thinking boldly, using the present tense, writing clearly, including emotion, painting a mental picture, communicating the vision, and committing resources to it.[1]",
+          "content_html": "<h2>3.1 What a useful vision does</h2>\n<p>A vision describes the future business you intend to create. The workbook recommends projecting five to ten years into the future, thinking boldly, using the present tense, writing clearly, including emotion, painting a mental picture, communicating the vision, and committing resources to it.[1]</p>\n<p>A vision is not a detailed plan. It is a picture of success that helps people decide which opportunities fit and which distractions do not. It should be ambitious enough to create movement but clear enough to influence choices.</p>\n<h3>A practical vision test</h3>\n<table>\n<thead>\n<tr>\n<th>Test</th>\n<th>Question</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Future</td>\n<td>Does it describe a meaningfully better business?</td>\n</tr>\n<tr>\n<td>Clarity</td>\n<td>Can a team member understand it on first reading?</td>\n</tr>\n<tr>\n<td>Relevance</td>\n<td>Does it matter to customers, owners, and employees?</td>\n</tr>\n<tr>\n<td>Distinction</td>\n<td>Does it reflect the business we want, rather than any business?</td>\n</tr>\n<tr>\n<td>Decision value</td>\n<td>Can it help us accept or reject an opportunity?</td>\n</tr>\n<tr>\n<td>Commitment</td>\n<td>Are we prepared to devote time and resources to it?</td>\n</tr>\n</tbody>\n</table>\n<h2>3.2 Imagine the future before drafting</h2>\n<h3>Activity 3A: Blue-sky reflection</h3>\n<table>\n<thead>\n<tr>\n<th>Prompt</th>\n<th>Your notes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>What does the business look and feel like in five years?</td>\n<td></td>\n</tr>\n<tr>\n<td>Which customers are we proud to serve?</td>\n<td></td>\n</tr>\n<tr>\n<td>What are we known for?</td>\n<td></td>\n</tr>\n<tr>\n<td>Which products or services create the greatest value?</td>\n<td></td>\n</tr>\n<tr>\n<td>How do people work together?</td>\n<td></td>\n</tr>\n<tr>\n<td>What is the owner or leader able to do that is difficult today?</td>\n<td></td>\n</tr>\n<tr>\n<td>What numbers or outcomes show success?</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Now draft a vision in the present tense. Aim for one short paragraph or two strong sentences.</p>\n<blockquote>\n<p><strong>Vision draft:</strong></p>\n</blockquote>\n<p>Ask a colleague or trusted adviser what picture appears in their mind when they read it. Revise any wording that is vague or generic.</p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 4,
+          "title": "Prepare Yourself to Get It Done",
+          "slug": "prepare-yourself-to-get-it-done",
+          "description": "The workbook links implementation with enjoyment, life balance, purpose, passion, energy, enthusiasm, engagement, and motivation.[1] This is not a suggestion that every task must be enjoyable. It is a reminder that plans are carried out by people, and persistent frustration or exhaustion can weaken execution.",
+          "content_html": "<h2>4.1 Direction requires personal energy</h2>\n<p>The workbook links implementation with enjoyment, life balance, purpose, passion, energy, enthusiasm, engagement, and motivation.[1] This is not a suggestion that every task must be enjoyable. It is a reminder that plans are carried out by people, and persistent frustration or exhaustion can weaken execution.</p>\n<p>Rate your current <strong>workplace enjoyment</strong> and <strong>energy or drive</strong> from 0 to 100.</p>\n<table>\n<thead>\n<tr>\n<th>Measure</th>\n<th style=\"text-align: right;\">Current rating</th>\n<th style=\"text-align: right;\">Desired rating in 90 days</th>\n<th>What most affects it?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Workplace enjoyment</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Energy and drive</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>4.2 Identify barriers precisely</h2>\n<p>“What is holding us back?” is useful only when the answer becomes specific. Replace broad labels with observable causes. For example, replace “lack of time” with “I approve every purchase and answer every service complaint, which consumes eight hours each week.” Specific barriers can be acted on.</p>\n<h3>Activity 4A: Barrier-to-action table</h3>\n<table>\n<thead>\n<tr>\n<th>Barrier or limiting attitude</th>\n<th>Evidence that it is real</th>\n<th>What is within my control?</th>\n<th>First action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>The workbook also distinguishes between a permanent rejection and “not now” when a customer says no.[1] Apply that thinking more broadly: a setback may require clarification, timing, revised value, or a different method rather than abandonment of the goal.</p>\n<h3>Activity 4B: Implementation commitment</h3>\n<p>Write one grounded affirmation or commitment in the present tense. It should describe a behaviour you control rather than a result you cannot guarantee.</p>\n<blockquote>\n<p><strong>Example:</strong> “I review our three priorities every Monday, remove one obstacle, and confirm the next action with its owner.”</p>\n<p><strong>My commitment:</strong></p>\n</blockquote>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 5,
+          "title": "Analyse the Business with SWOT",
+          "slug": "analyse-the-business-with-swot",
+          "description": "A SWOT analysis separates internal conditions from external conditions.",
+          "content_html": "<h2>5.1 Use SWOT as a decision tool</h2>\n<p>A SWOT analysis separates internal conditions from external conditions.</p>\n<table>\n<thead>\n<tr>\n<th>Category</th>\n<th>Meaning</th>\n<th>Typical examples</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Strengths</strong></td>\n<td>Internal capabilities or assets that help the business succeed</td>\n<td>Trusted relationships, specialised knowledge, reliable process, cash reserves</td>\n</tr>\n<tr>\n<td><strong>Weaknesses</strong></td>\n<td>Internal limitations that reduce performance or increase risk</td>\n<td>Owner dependence, inconsistent service, low margins, missing data</td>\n</tr>\n<tr>\n<td><strong>Opportunities</strong></td>\n<td>External conditions the business could use to its advantage</td>\n<td>New customer need, underserved location, technology, partnership</td>\n</tr>\n<tr>\n<td><strong>Threats</strong></td>\n<td>External conditions that could cause harm</td>\n<td>New competitor, regulation, supplier failure, changing demand</td>\n</tr>\n</tbody>\n</table>\n<p>The workbook applies strategic analysis across vision, strategy, structure, products and services, marketing and sales, people, culture, systems and processes, and finance.[1] This wider view prevents a SWOT from becoming only a marketing exercise.</p>\n<h3>Activity 5A: Focused SWOT</h3>\n<p>Write no more than five items in each category. Prefer specific evidence over general labels.</p>\n<table>\n<thead>\n<tr>\n<th>Strengths: internal and helpful</th>\n<th>Weaknesses: internal and harmful</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td>1.</td>\n</tr>\n<tr>\n<td>2.</td>\n<td>2.</td>\n</tr>\n<tr>\n<td>3.</td>\n<td>3.</td>\n</tr>\n<tr>\n<td>4.</td>\n<td>4.</td>\n</tr>\n<tr>\n<td>5.</td>\n<td>5.</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>Opportunities: external and helpful</th>\n<th>Threats: external and harmful</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td>1.</td>\n</tr>\n<tr>\n<td>2.</td>\n<td>2.</td>\n</tr>\n<tr>\n<td>3.</td>\n<td>3.</td>\n</tr>\n<tr>\n<td>4.</td>\n<td>4.</td>\n</tr>\n<tr>\n<td>5.</td>\n<td>5.</td>\n</tr>\n</tbody>\n</table>\n<h2>5.2 Convert analysis into options</h2>\n<p>A completed SWOT is not yet a strategy. Use the combinations below to turn observations into choices.</p>\n<table>\n<thead>\n<tr>\n<th>Combination</th>\n<th>Strategic question</th>\n<th>Your strongest option</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Strength + opportunity</td>\n<td>How can we use a strength to capture an opportunity?</td>\n<td></td>\n</tr>\n<tr>\n<td>Strength + threat</td>\n<td>How can we use a strength to reduce exposure to a threat?</td>\n<td></td>\n</tr>\n<tr>\n<td>Weakness + opportunity</td>\n<td>Which weakness must be corrected to pursue an opportunity?</td>\n<td></td>\n</tr>\n<tr>\n<td>Weakness + threat</td>\n<td>Which weakness makes a threat especially dangerous?</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 6,
+          "title": "Choose Direction and Priorities",
+          "slug": "choose-direction-and-priorities",
+          "description": "The workbook’s strategic business-plan outline groups marketing, products/services, and finance as business drivers and sales, people, culture, and systems/processes as business enablers.[1] A driver contributes directly to demand, value, or financial performance. An enabler provides the capability to deliver reliably. The two must support one another.",
+          "content_html": "<h2>6.1 Distinguish drivers from enablers</h2>\n<p>The workbook’s strategic business-plan outline groups <strong>marketing, products/services, and finance</strong> as business drivers and <strong>sales, people, culture, and systems/processes</strong> as business enablers.[1] A driver contributes directly to demand, value, or financial performance. An enabler provides the capability to deliver reliably. The two must support one another.</p>\n<p>For example, launching a new service is unlikely to succeed without a sales approach, capable people, supportive behaviours, and a repeatable delivery process.</p>\n<h2>6.2 Select no more than three priorities</h2>\n<p>A priority should state a meaningful result, not only an activity. “Create social posts” is an activity. “Generate ten qualified enquiries from ideal customers by 30 June” is a result that may require social posts and other actions.</p>\n<p>Score possible priorities using the following matrix.</p>\n<table>\n<thead>\n<tr>\n<th>Candidate priority</th>\n<th style=\"text-align: right;\">Alignment with vision, 1–5</th>\n<th style=\"text-align: right;\">Customer value, 1–5</th>\n<th style=\"text-align: right;\">Financial or risk impact, 1–5</th>\n<th style=\"text-align: right;\">Feasibility in 90 days, 1–5</th>\n<th style=\"text-align: right;\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n</tbody>\n</table>\n<p>Choose the three strongest priorities. A balanced set often includes one customer or revenue priority, one operational capability priority, and one people or leadership priority, but your business may require a different mix.</p>\n<h3>Activity 6A: Define each priority</h3>\n<table>\n<thead>\n<tr>\n<th>Priority</th>\n<th>Desired 90-day result</th>\n<th>Why it matters</th>\n<th>Measure</th>\n<th>Owner</th>\n<th>First action</th>\n<th>Review date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h1>Course capstone: Strategy-on-a-Page</h1>\n<p>Bring your strongest answers together below. Use concise language. The objective is not to include everything you know; it is to make direction visible and usable.</p>\n<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>Final statement</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Business purpose</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Current position</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Desired 12-month position</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Ideal customer</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Customer’s main need</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Five-year vision</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Most important strength</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Most important weakness</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Most valuable opportunity</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Most serious threat</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>90-day priority 1</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>90-day priority 2</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>90-day priority 3</strong></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Personal implementation commitment</strong></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Capstone quality check</h2>\n<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>Yes/Not yet</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The purpose names a customer and valuable result.</td>\n<td></td>\n</tr>\n<tr>\n<td>The current and desired positions include observable facts or numbers.</td>\n<td></td>\n</tr>\n<tr>\n<td>The ideal customer is specific enough to guide marketing and sales.</td>\n<td></td>\n</tr>\n<tr>\n<td>The vision presents a clear picture of future success.</td>\n<td></td>\n</tr>\n<tr>\n<td>The SWOT items are correctly classified as internal or external.</td>\n<td></td>\n</tr>\n<tr>\n<td>Each priority is connected to the vision or a major SWOT issue.</td>\n<td></td>\n</tr>\n<tr>\n<td>Each priority has an owner, measure, first action, and review date.</td>\n<td></td>\n</tr>\n<tr>\n<td>The plan can be explained in less than five minutes.</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Put the learning into action</h2>\n<p>Within the next two business days, share your Strategy-on-a-Page with one person who understands the business. Ask two questions: <strong>“What is unclear?”</strong> and <strong>“Which priority would make the greatest difference?”</strong> Revise the page only after considering the evidence behind the feedback.</p>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        }
+      ],
+      "quiz": {
+        "title": "Know Your Business and Set Its Direction — Final Quiz",
+        "slug": "course-1-final-quiz",
+        "description": "Complete this ten-question assessment after finishing all six course lessons. A score of 80% is required to pass.",
+        "questions": [
+          {
+            "question": "Which purpose statement is the most useful for guiding a business?",
+            "options": {
+              "a": "“To be the best business in town.”",
+              "b": "“We exist to help local tradespeople control cash flow through accurate bookkeeping and practical monthly guidance.”",
+              "c": "“We provide bookkeeping, payroll, reports, software, and many other services.”",
+              "d": "“To make more profit every year.”"
+            },
+            "correct": "b",
+            "explanation": "It names the customer, the valuable result, and the means of creating that result.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Why should a strategic plan begin with a current-state business snapshot?",
+            "options": {
+              "a": "It guarantees that all future targets will be achieved.",
+              "b": "It replaces the need to speak with customers.",
+              "c": "It establishes a factual baseline from which gaps and progress can be judged.",
+              "d": "It allows the owner to avoid selecting priorities."
+            },
+            "correct": "c",
+            "explanation": "A current-state snapshot creates the baseline needed to identify gaps and measure change.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Which statement correctly distinguishes customer categories?",
+            "options": {
+              "a": "A current customer is always an ideal customer.",
+              "b": "A future customer has already purchased, while a current customer has not.",
+              "c": "An ideal customer is defined only by the size of the sale.",
+              "d": "A current customer buys now, a future customer may be served later, and an ideal customer fits the direction and value needs of the business."
+            },
+            "correct": "d",
+            "explanation": "The categories describe timing and fit; present customers are not automatically ideal.",
+            "review": "Lesson 2"
+          },
+          {
+            "question": "Which source provides the strongest evidence of a customer need?",
+            "options": {
+              "a": "The owner’s personal assumption without customer contact",
+              "b": "A competitor’s slogan",
+              "c": "Repeated customer questions, purchase behaviour, interviews, and lost-sale reasons",
+              "d": "A general trend that has no connection to the target customer"
+            },
+            "correct": "c",
+            "explanation": "Direct patterns in customer language and behaviour provide stronger evidence than unsupported assumptions.",
+            "review": "Lesson 2"
+          },
+          {
+            "question": "Which draft best follows the course’s vision-statement principles?",
+            "options": {
+              "a": "“We might try to grow eventually.”",
+              "b": "“We are the region’s most trusted maintenance partner, known for preventing downtime and creating skilled local careers.”",
+              "c": "“Complete three advertisements next month.”",
+              "d": "“Buy a new scheduling system.”"
+            },
+            "correct": "b",
+            "explanation": "It is present-tense, future-oriented, clear, relevant, and capable of guiding choices.",
+            "review": "Lesson 3"
+          },
+          {
+            "question": "Which item belongs in the weaknesses part of a SWOT analysis?",
+            "options": {
+              "a": "A new regulation that may increase compliance cost",
+              "b": "A growing customer segment that competitors overlook",
+              "c": "Strong customer referrals and repeat purchases",
+              "d": "Critical customer knowledge held by only one employee"
+            },
+            "correct": "d",
+            "explanation": "Knowledge concentration is an internal limitation and therefore a weakness.",
+            "review": "Lesson 5"
+          },
+          {
+            "question": "Which pairing best reflects the workbook’s distinction between a business driver and an enabler?",
+            "options": {
+              "a": "Product/service development is a driver; systems and processes are an enabler.",
+              "b": "Culture is a driver; finance is an enabler.",
+              "c": "Sales is a driver; marketing is an enabler.",
+              "d": "Every business area is classified only as a driver."
+            },
+            "correct": "a",
+            "explanation": "The course treats marketing, products/services, and finance as drivers, while sales, people, culture, and systems/processes enable delivery.",
+            "review": "Lesson 6"
+          },
+          {
+            "question": "Which barrier statement is most actionable?",
+            "options": {
+              "a": "“Business is difficult.”",
+              "b": "“We never have enough time.”",
+              "c": "“I personally approve every routine purchase, which delays work and uses about six hours each week.”",
+              "d": "“Customers do not understand anything.”"
+            },
+            "correct": "c",
+            "explanation": "It identifies an observable cause, scale, and behaviour that can be changed.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "Scenario: A café’s vision is to become the preferred weekday breakfast venue for nearby office workers. Its analysis shows slow morning service, strong food reviews, and growing office occupancy. Which 90-day priority is best aligned?",
+            "options": {
+              "a": "Add a dinner menu because another café has one.",
+              "b": "Reduce average order-to-collection time from 12 minutes to 7 minutes while maintaining food ratings.",
+              "c": "Repaint the storage room without measuring any effect.",
+              "d": "Launch five unrelated products at once."
+            },
+            "correct": "b",
+            "explanation": "The priority connects the customer segment, vision, weakness, and opportunity to a measurable result.",
+            "review": "Lessons 5–6"
+          },
+          {
+            "question": "Scenario: A repair business learns that a new industrial estate will open nearby next year and may require rapid equipment servicing. How should this item be classified in a SWOT analysis?",
+            "options": {
+              "a": "Opportunity, because it is an external condition the business may use",
+              "b": "Weakness, because it has not happened yet",
+              "c": "Strength, because it is an internal capability",
+              "d": "Threat, because all change is harmful"
+            },
+            "correct": "a",
+            "explanation": "The new estate is external and potentially helpful, so it is an opportunity.",
+            "review": "Lesson 5"
+          }
+        ],
+        "pass_mark": 80,
+        "max_attempts": 2,
+        "show_feedback": true,
+        "randomize": false,
+        "duration": "15 minutes",
+        "estimated_duration": 15
+      }
+    },
+    {
+      "title": "Build Systems That Get Results",
+      "slug": "building-better-business-systems-processes",
+      "subtitle": "Document reliable work, delegate clearly, protect continuity, and improve the operating system.",
+      "description": "A business becomes difficult to manage when important work depends on memory, individual heroics, or constant owner intervention. This course helps you turn recurring work into repeatable systems. You will identify the processes that most need attention, document one procedure, clarify responsibilities and hand-offs, decide what to delegate or improve, audit the wider operating system, and build a 90-day improvement plan. The course is adapted from the systems, procedure, role, delegation, and continuous-improvement material in the supplied *Building Better Businesses Workbook*.[1]\n\nCourse outcome: You will finish with a practical Process Improvement Pack that another capable person could use to perform, manage, and improve an important piece of work.",
+      "category": "Business Management",
+      "level": "Beginner",
+      "duration": "90–120 minutes",
+      "language": "English",
+      "price": 0,
+      "status": "published",
+      "featured": false,
+      "certificate_enabled": true,
+      "learning_outcomes": [
+        "Explain systems, processes, and procedures in practical terms",
+        "Identify work that should be documented first",
+        "Write a usable procedure",
+        "Distinguish roles, responsibilities, and tasks",
+        "Make sound delegation decisions",
+        "Audit systems across the business",
+        "And use a simple review cycle to improve performance"
+      ],
+      "target_audience": "Business owners, operations managers, supervisors, and team members responsible for reliable service delivery.",
+      "requirements": "No prior systems qualification is required. Access to a real recurring business process is recommended for the activities.",
+      "sort_order": 102,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "See the Business as a System",
+          "slug": "see-the-business-as-a-system",
+          "description": "The workbook describes a system as a process or routine and presents systems across management, staff work, technology, finance, customer service, marketing, sales, and continuous improvement.[1] For this course, the following distinctions make documentation easier.",
+          "content_html": "<h2>1.1 Three practical terms</h2>\n<p>The workbook describes a system as a process or routine and presents systems across management, staff work, technology, finance, customer service, marketing, sales, and continuous improvement.[1] For this course, the following distinctions make documentation easier.</p>\n<table>\n<thead>\n<tr>\n<th>Term</th>\n<th>Practical meaning</th>\n<th>Example</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>System</strong></td>\n<td>The connected people, rules, tools, information, and processes used to achieve an outcome</td>\n<td>Customer-service system</td>\n</tr>\n<tr>\n<td><strong>Process</strong></td>\n<td>The flow of work from a trigger to an outcome</td>\n<td>Receive, investigate, resolve, and close a complaint</td>\n</tr>\n<tr>\n<td><strong>Procedure</strong></td>\n<td>The agreed instructions for completing a defined task or part of a process</td>\n<td>How to log and acknowledge a complaint</td>\n</tr>\n</tbody>\n</table>\n<p>A procedure alone will not repair a broken system. If employees lack authority, the software loses information, or targets reward the wrong behaviour, better instructions may not be enough. Examine the complete operating environment.</p>\n<h2>1.2 Why systemisation matters</h2>\n<p>The workbook highlights three organisational levels. At management level, leaders set strategy, design processes, seek improvement, and remain open to ideas. At staff level, people need both <strong>efficiency</strong>, completing work with minimal waste, and <strong>effectiveness</strong>, completing the correct work accurately. Technology should support the work through suitable software, policies, “how we do it here” guidance, and contingency arrangements.[1]</p>\n<p>Systemisation can create four forms of value:</p>\n<table>\n<thead>\n<tr>\n<th>Value</th>\n<th>Guiding question</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Consistency</td>\n<td>Does the customer receive a reliable result?</td>\n</tr>\n<tr>\n<td>Capacity</td>\n<td>Can work be completed without unnecessary owner involvement?</td>\n</tr>\n<tr>\n<td>Control</td>\n<td>Can the business see whether the process is working?</td>\n</tr>\n<tr>\n<td>Continuity</td>\n<td>Can work continue when a key person or tool is unavailable?</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 1A: Systems pain-point diagnostic</h3>\n<table>\n<thead>\n<tr>\n<th>Recurring problem</th>\n<th>Where does it appear?</th>\n<th>Who is affected?</th>\n<th>Frequency</th>\n<th>Cost, risk, delay, or customer effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Select one problem that is frequent, consequential, and sufficiently narrow to improve within 90 days.</p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 2,
+          "title": "Choose the Right Process to Document",
+          "slug": "choose-the-right-process-to-document",
+          "description": "Trying to document every activity at once usually creates a large manual that people do not use. Begin with work where inconsistency is expensive, risky, frustrating, or visible to customers.",
+          "content_html": "<h2>2.1 Documentation should follow priority</h2>\n<p>Trying to document every activity at once usually creates a large manual that people do not use. Begin with work where inconsistency is expensive, risky, frustrating, or visible to customers.</p>\n<p>Good early candidates often have one or more of these characteristics:</p>\n<table>\n<thead>\n<tr>\n<th>Indicator</th>\n<th>Why it raises priority</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The task happens frequently.</td>\n<td>Small waste or error is repeated many times.</td>\n</tr>\n<tr>\n<td>Errors create financial, safety, legal, or customer risk.</td>\n<td>A clear method protects the business and its stakeholders.</td>\n</tr>\n<tr>\n<td>Only one person knows how to perform it.</td>\n<td>Knowledge concentration threatens continuity.</td>\n</tr>\n<tr>\n<td>The task causes repeated questions or rework.</td>\n<td>A common method can reduce interruption and variation.</td>\n</tr>\n<tr>\n<td>The task contains a difficult hand-off.</td>\n<td>Missing information often appears between people or departments.</td>\n</tr>\n<tr>\n<td>The customer directly experiences the outcome.</td>\n<td>Reliability affects trust and reputation.</td>\n</tr>\n<tr>\n<td>The task is likely to be delegated.</td>\n<td>The receiver needs clear outcomes, authority, and guidance.</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 2A: Process-priority matrix</h3>\n<p>Rate each candidate process from <strong>1 (low)</strong> to <strong>5 (high)</strong>. For “current consistency,” reverse the score so that poor consistency receives a high need score.</p>\n<table>\n<thead>\n<tr>\n<th>Candidate process</th>\n<th style=\"text-align: right;\">Frequency</th>\n<th style=\"text-align: right;\">Consequence of error</th>\n<th style=\"text-align: right;\">Customer impact</th>\n<th style=\"text-align: right;\">Knowledge concentration</th>\n<th style=\"text-align: right;\">Need caused by poor consistency</th>\n<th style=\"text-align: right;\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n</tr>\n</tbody>\n</table>\n<p>Choose one process. Check that its beginning and end can be stated clearly.</p>\n<blockquote>\n<p><strong>Selected process:</strong><br>\n<strong>Trigger or starting point:</strong><br>\n<strong>Required outcome or ending point:</strong></p>\n</blockquote>\n<h2>2.2 Define success before steps</h2>\n<p>A process can be completed exactly as written and still produce a poor outcome if the objective is unclear. Define success through a combination of quality, timing, cost, compliance, and customer experience.</p>\n<h3>Activity 2B: Process objective</h3>\n<p>Complete this sentence:</p>\n<blockquote>\n<p><strong>The objective of this process is to [produce the result] for [recipient or customer] within [time or service level], while meeting [quality, cost, risk, or compliance condition].</strong></p>\n</blockquote>\n<p>List two indicators that would show whether the objective is being achieved.</p>\n<table>\n<thead>\n<tr>\n<th>Indicator</th>\n<th>Current result</th>\n<th>Desired result</th>\n<th>How it will be measured</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 3,
+          "title": "Write a Usable Procedure",
+          "slug": "write-a-usable-procedure",
+          "description": "The workbook’s procedure template includes responsibility, objectives, the person performing the work, ordered steps, and links to supporting material. Its emergency-procedure example also shows the value of clear actions, forms, maps, checklists, and named roles.[1]",
+          "content_html": "<h2>3.1 Essential elements</h2>\n<p>The workbook’s procedure template includes responsibility, objectives, the person performing the work, ordered steps, and links to supporting material. Its emergency-procedure example also shows the value of clear actions, forms, maps, checklists, and named roles.[1]</p>\n<p>A usable procedure should answer seven questions.</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Required information</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Why?</td>\n<td>Objective and expected outcome</td>\n</tr>\n<tr>\n<td>When?</td>\n<td>Trigger, frequency, and deadline</td>\n</tr>\n<tr>\n<td>Who?</td>\n<td>Accountable role and performing role</td>\n</tr>\n<tr>\n<td>What?</td>\n<td>Scope, inputs, outputs, and exclusions</td>\n</tr>\n<tr>\n<td>How?</td>\n<td>Ordered actions and decision points</td>\n</tr>\n<tr>\n<td>With what?</td>\n<td>Systems, forms, templates, links, equipment, and records</td>\n</tr>\n<tr>\n<td>How well?</td>\n<td>Quality checks, approval, measure, and escalation rule</td>\n</tr>\n</tbody>\n</table>\n<p>Write for a capable person who is unfamiliar with this specific task. Avoid unexplained abbreviations and phrases such as “handle as normal.” Use action verbs and one main action per step.</p>\n<h2>3.2 Map the process before writing detail</h2>\n<h3>Activity 3A: High-level flow</h3>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: right;\">Stage</th>\n<th>Input received</th>\n<th>Main action</th>\n<th>Output produced</th>\n<th>Handoff to</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: right;\">1</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">2</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">3</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">4</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">5</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Look for delays, duplicate entry, unclear approvals, missing information, or unnecessary hand-offs. Improve the flow before preserving it in a procedure.</p>\n<h2>3.3 Draft the procedure</h2>\n<h3>Activity 3B: Procedure template</h3>\n<table>\n<thead>\n<tr>\n<th>Procedure field</th>\n<th>Details</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Procedure title</td>\n<td></td>\n</tr>\n<tr>\n<td>Version and date</td>\n<td></td>\n</tr>\n<tr>\n<td>Process owner</td>\n<td></td>\n</tr>\n<tr>\n<td>Objective</td>\n<td></td>\n</tr>\n<tr>\n<td>Trigger</td>\n<td></td>\n</tr>\n<tr>\n<td>Scope and exclusions</td>\n<td></td>\n</tr>\n<tr>\n<td>Performed by</td>\n<td></td>\n</tr>\n<tr>\n<td>Required inputs</td>\n<td></td>\n</tr>\n<tr>\n<td>Required output</td>\n<td></td>\n</tr>\n<tr>\n<td>Deadline or service level</td>\n<td></td>\n</tr>\n<tr>\n<td>Systems, forms, links, or equipment</td>\n<td></td>\n</tr>\n<tr>\n<td>Quality check or approval</td>\n<td></td>\n</tr>\n<tr>\n<td>Escalation condition and contact</td>\n<td></td>\n</tr>\n<tr>\n<td>Record-retention location</td>\n<td></td>\n</tr>\n<tr>\n<td>Next review date</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: right;\">Step</th>\n<th>Action</th>\n<th>Person or role</th>\n<th>Tool, form, or link</th>\n<th>Quality check or decision rule</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: right;\">1</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">2</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">3</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">4</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">5</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">6</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">7</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">8</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">9</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td style=\"text-align: right;\">10</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>3.4 Test before publishing</h2>\n<p>Ask a capable colleague who does not normally perform the task to walk through the procedure. The objective is to discover gaps, not to test the colleague.</p>\n<table>\n<thead>\n<tr>\n<th>Test question</th>\n<th>Finding</th>\n<th>Required revision</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Was the trigger clear?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Could the person locate every input and resource?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Were steps in the correct order?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Were decisions and exceptions explained?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Could the person recognise an acceptable result?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Was escalation clear?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Was any knowledge still held only in someone’s head?</td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 4,
+          "title": "Clarify Roles and Delegate Well",
+          "slug": "clarify-roles-and-delegate-well",
+          "description": "The workbook asks learners to identify a role or position, its related responsibilities, and its tasks, then decide what can be delegated, changed, or improved.[1]",
+          "content_html": "<h2>4.1 Separate position, responsibility, and task</h2>\n<p>The workbook asks learners to identify a role or position, its related responsibilities, and its tasks, then decide what can be delegated, changed, or improved.[1]</p>\n<table>\n<thead>\n<tr>\n<th>Term</th>\n<th>Meaning</th>\n<th>Example</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Position or role</strong></td>\n<td>The function a person fills</td>\n<td>Office manager</td>\n</tr>\n<tr>\n<td><strong>Responsibility</strong></td>\n<td>An outcome or area the role is expected to maintain</td>\n<td>Maintain a smooth customer onboarding operation</td>\n</tr>\n<tr>\n<td><strong>Task</strong></td>\n<td>A specific action completed as part of the responsibility</td>\n<td>Verify the signed agreement and create the customer record</td>\n</tr>\n<tr>\n<td><strong>Authority</strong></td>\n<td>The decisions or resources the role may use</td>\n<td>Approve a standard onboarding correction without owner permission</td>\n</tr>\n<tr>\n<td><strong>Accountability</strong></td>\n<td>The obligation to report and answer for the result</td>\n<td>Report weekly onboarding delays and corrective actions</td>\n</tr>\n</tbody>\n</table>\n<p>Confusion appears when a person receives a task without authority, a responsibility without measures, or accountability without access to information.</p>\n<h3>Activity 4A: Role-and-task map</h3>\n<table>\n<thead>\n<tr>\n<th>Role</th>\n<th>Core responsibility</th>\n<th>Recurring tasks</th>\n<th>Decisions the role may make</th>\n<th>Measure of success</th>\n<th>Escalation required when…</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>4.2 Delegation transfers ownership of work, not leadership responsibility</h2>\n<p>Effective delegation requires a defined result, context, constraints, authority, resources, checkpoints, and feedback. Delegating only the action while retaining every decision often creates more interruption rather than less.</p>\n<p>Use the following decision categories.</p>\n<table>\n<thead>\n<tr>\n<th>Decision</th>\n<th>Appropriate when…</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Retain</strong></td>\n<td>The work requires authority, judgement, confidentiality, or risk ownership that cannot yet be transferred.</td>\n</tr>\n<tr>\n<td><strong>Delegate</strong></td>\n<td>Another capable person can own the result with suitable authority and support.</td>\n</tr>\n<tr>\n<td><strong>Train then delegate</strong></td>\n<td>The work is suitable but capability must be developed first.</td>\n</tr>\n<tr>\n<td><strong>Automate</strong></td>\n<td>The work is rules-based, repetitive, stable, and the control risks are understood.</td>\n</tr>\n<tr>\n<td><strong>Simplify or improve</strong></td>\n<td>The work is necessary but contains avoidable steps or variation.</td>\n</tr>\n<tr>\n<td><strong>Stop</strong></td>\n<td>The activity does not create sufficient value, control, learning, or compliance.</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 4B: Delegation and improvement decisions</h3>\n<table>\n<thead>\n<tr>\n<th>Current task</th>\n<th style=\"text-align: right;\">Time used</th>\n<th>Current owner</th>\n<th>Decision</th>\n<th>Future owner or method</th>\n<th>Authority/resources needed</th>\n<th>First checkpoint</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Choose one task that can move within the next two weeks. Agree on the desired result and checkpoint before transferring it.</p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 5,
+          "title": "Audit the Wider Operating System",
+          "slug": "audit-the-wider-operating-system",
+          "description": "The workbook’s business-systems checklist spans business planning, financial systems, job descriptions and people practices, customer service, marketing, sales, and continuous improvement.[1] The purpose of a checklist is not to implement every item. It is to identify gaps, determine relative priority, and select an achievable sequence.",
+          "content_html": "<h2>5.1 Look beyond the selected process</h2>\n<p>The workbook’s business-systems checklist spans business planning, financial systems, job descriptions and people practices, customer service, marketing, sales, and continuous improvement.[1] The purpose of a checklist is not to implement every item. It is to identify gaps, determine relative priority, and select an achievable sequence.</p>\n<p>Rate each area as <strong>Implemented</strong>, <strong>Needs attention</strong>, or <strong>Not currently relevant</strong>. Assign priority <strong>1 (highest)</strong> to <strong>4 (lower)</strong> only to items that need attention.</p>\n<h3>Activity 5A: Priority systems audit</h3>\n<table>\n<thead>\n<tr>\n<th>System area</th>\n<th>Control or practice</th>\n<th>Status</th>\n<th style=\"text-align: right;\">Priority, 1–4</th>\n<th>Evidence or next action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Planning</td>\n<td>Purpose, vision, SWOT, annual action plan, and key indicators are documented</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Structure</td>\n<td>Organisation chart, responsibilities, and delegations are clear</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Finance</td>\n<td>Budget, pricing, bookkeeping, cash-flow monitoring, and receivables reviews are reliable</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>People</td>\n<td>Job descriptions, hiring, orientation, training, performance, and workplace policies are maintained</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Customer service</td>\n<td>Telephone/service standards, hand-offs, quality checks, feedback, and complaints are managed</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Marketing</td>\n<td>Target market, positioning, budget, schedule, referral activity, and digital presence are defined</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Sales</td>\n<td>Qualification, discovery, follow-up, objections, goals, and prospect tracking follow an agreed method</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Technology</td>\n<td>Suitable tools, access controls, backups, and contingency arrangements support operations</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Improvement</td>\n<td>Processes are documented, reviewed, measured, prioritised, and updated</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Select the three highest-priority gaps. Confirm that they reflect actual business risk or value rather than personal preference.</p>\n<h2>5.2 Check continuity and contingency</h2>\n<p>A system is vulnerable when one person, device, supplier, password, location, or data source is indispensable. Consider reasonable disruption scenarios without trying to predict every possibility.</p>\n<h3>Activity 5B: Continuity check</h3>\n<table>\n<thead>\n<tr>\n<th>Critical dependency</th>\n<th>What happens if it is unavailable?</th>\n<th>Existing backup or workaround</th>\n<th>Gap to close</th>\n<th>Owner and date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Key person</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Core software or device</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Business data</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Supplier or contractor</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Premises or access</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 6,
+          "title": "Improve Continuously",
+          "slug": "improve-continuously",
+          "description": "The workbook includes process documentation, quarterly reviews against plan, prioritisation, improvement planning, and an operations manual as components of continuous improvement.[1] It also refers to a Plan–Do–Act cycle. For practical use, this course expands the cycle to Plan–Do–Review–Improve so that evidence is examined before the next change.",
+          "content_html": "<h2>6.1 Use a visible review cycle</h2>\n<p>The workbook includes process documentation, quarterly reviews against plan, prioritisation, improvement planning, and an operations manual as components of continuous improvement.[1] It also refers to a Plan–Do–Act cycle. For practical use, this course expands the cycle to <strong>Plan–Do–Review–Improve</strong> so that evidence is examined before the next change.</p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Main question</th>\n<th>Typical output</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Plan</strong></td>\n<td>What result and method will we test?</td>\n<td>Objective, owner, measure, and proposed change</td>\n</tr>\n<tr>\n<td><strong>Do</strong></td>\n<td>Can we run the change on a controlled scale?</td>\n<td>Trial or implementation record</td>\n</tr>\n<tr>\n<td><strong>Review</strong></td>\n<td>What happened compared with the expected result?</td>\n<td>Data, feedback, exceptions, and lessons</td>\n</tr>\n<tr>\n<td><strong>Improve</strong></td>\n<td>What will we keep, change, standardise, or stop?</td>\n<td>Updated procedure and next test</td>\n</tr>\n</tbody>\n</table>\n<p>Avoid changing multiple variables at once when a small test is possible. Otherwise, it may be difficult to know what caused the result.</p>\n<h3>Activity 6A: Improvement experiment</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Your plan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Process being improved</td>\n<td></td>\n</tr>\n<tr>\n<td>Problem statement</td>\n<td></td>\n</tr>\n<tr>\n<td>Baseline evidence</td>\n<td></td>\n</tr>\n<tr>\n<td>Proposed change</td>\n<td></td>\n</tr>\n<tr>\n<td>Expected result</td>\n<td></td>\n</tr>\n<tr>\n<td>Measure</td>\n<td></td>\n</tr>\n<tr>\n<td>Trial period</td>\n<td></td>\n</tr>\n<tr>\n<td>Owner</td>\n<td></td>\n</tr>\n<tr>\n<td>People affected</td>\n<td></td>\n</tr>\n<tr>\n<td>Risk or control to monitor</td>\n<td></td>\n</tr>\n<tr>\n<td>Review date</td>\n<td></td>\n</tr>\n<tr>\n<td>Decision after review: keep, change, standardise, or stop</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h1>Course capstone: Process Improvement Pack</h1>\n<p>Complete the four components below.</p>\n<h2>Component 1: Priority procedure</h2>\n<p>Include the final version of the procedure created in Activity 3B. Confirm that it has been tested or schedule the test.</p>\n<h2>Component 2: Role and delegation decision</h2>\n<table>\n<thead>\n<tr>\n<th>Responsibility involved</th>\n<th>Current arrangement</th>\n<th>Improved arrangement</th>\n<th>Authority provided</th>\n<th>Checkpoint</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Component 3: Systems priorities</h2>\n<table>\n<thead>\n<tr>\n<th>Priority gap</th>\n<th>Business impact</th>\n<th>90-day result</th>\n<th>Action owner</th>\n<th>Due date</th>\n<th>Evidence of completion</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Component 4: Review rhythm</h2>\n<table>\n<thead>\n<tr>\n<th>Review</th>\n<th>Frequency</th>\n<th>Participants</th>\n<th>Measures reviewed</th>\n<th>Decisions recorded where?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Process review</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Systems-priority review</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Procedure version review</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Capstone quality check</h2>\n<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>Yes/Not yet</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The selected process is important enough to justify documentation.</td>\n<td></td>\n</tr>\n<tr>\n<td>The process has a clear trigger, outcome, and measure.</td>\n<td></td>\n</tr>\n<tr>\n<td>Responsibility and authority are visible.</td>\n<td></td>\n</tr>\n<tr>\n<td>Steps use clear actions and include relevant decision rules.</td>\n<td></td>\n</tr>\n<tr>\n<td>Forms, links, systems, records, and escalation routes are identified.</td>\n<td></td>\n</tr>\n<tr>\n<td>A capable person unfamiliar with the task can test the procedure.</td>\n<td></td>\n</tr>\n<tr>\n<td>Delegation includes outcome, authority, resources, and a checkpoint.</td>\n<td></td>\n</tr>\n<tr>\n<td>Improvement priorities have owners, dates, and evidence of completion.</td>\n<td></td>\n</tr>\n<tr>\n<td>The procedure has a review date and version.</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Put the learning into action</h2>\n<p>Within the next five business days, test the procedure with the person most likely to use it. Watch where they pause, ask a question, or seek missing information. Revise the procedure immediately after the test, then save it in one agreed location with a clear version date.</p>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        }
+      ],
+      "quiz": {
+        "title": "Build Systems That Get Results — Final Quiz",
+        "slug": "course-2-final-quiz",
+        "description": "Complete this ten-question assessment after finishing all six course lessons. A score of 80% is required to pass.",
+        "questions": [
+          {
+            "question": "Which statement best distinguishes a system, process, and procedure?",
+            "options": {
+              "a": "A system connects people, rules, tools, and processes; a process is a flow of work; a procedure gives agreed instructions for defined work.",
+              "b": "They are three words for exactly the same document.",
+              "c": "A system is software, a process is a person, and a procedure is a financial report.",
+              "d": "A procedure is always broader than the entire business system."
+            },
+            "correct": "a",
+            "explanation": "The three concepts operate at different levels: connected system, work flow, and task instructions.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Which process should normally be documented first?",
+            "options": {
+              "a": "A rare, low-risk activity that no one expects to repeat",
+              "b": "The process the owner personally enjoys most",
+              "c": "Every process at the same time",
+              "d": "A frequent customer-facing process with repeated errors and knowledge held by one person"
+            },
+            "correct": "d",
+            "explanation": "Frequency, customer impact, error consequence, and knowledge concentration make it a strong early priority.",
+            "review": "Lesson 2"
+          },
+          {
+            "question": "Which process objective is strongest?",
+            "options": {
+              "a": "“Handle complaints better.”",
+              "b": "“Try to make customers happy.”",
+              "c": "“Acknowledge every logged complaint within one business day, assign a named owner, and record the agreed next step.”",
+              "d": "“Write a long complaint document.”"
+            },
+            "correct": "c",
+            "explanation": "It defines observable service results, timing, ownership, and a record.",
+            "review": "Lesson 2"
+          },
+          {
+            "question": "Which information is essential in a usable procedure?",
+            "options": {
+              "a": "Objective, trigger, responsible roles, ordered actions, resources, quality checks, and escalation",
+              "b": "Only the name of the person who first performed the task",
+              "c": "A history of the entire company",
+              "d": "General encouragement without instructions"
+            },
+            "correct": "a",
+            "explanation": "These elements allow a capable person to know why, when, who, what, how, with what, and how well.",
+            "review": "Lesson 3"
+          },
+          {
+            "question": "Which statement correctly separates a responsibility from a task?",
+            "options": {
+              "a": "A responsibility is a specific click; a task is an entire business outcome.",
+              "b": "A responsibility is an outcome or area a role must maintain; a task is a specific action that contributes to it.",
+              "c": "Responsibilities apply only to owners, while employees have tasks only.",
+              "d": "They should never be connected to measures."
+            },
+            "correct": "b",
+            "explanation": "Responsibilities concern maintained outcomes; tasks are actions that support those outcomes.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "Which delegation approach is most effective?",
+            "options": {
+              "a": "Transfer a task without explaining the result, authority, or deadline.",
+              "b": "Retain every decision after telling the employee they own the work.",
+              "c": "Delegate only after the work has already become urgent.",
+              "d": "Define the required result, boundaries, authority, resources, and checkpoints."
+            },
+            "correct": "d",
+            "explanation": "Good delegation transfers a clear result with suitable authority, resources, and review.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "What is the main purpose of a contingency arrangement?",
+            "options": {
+              "a": "To guarantee that disruption can never occur",
+              "b": "To allow critical work to continue or recover when a key person, tool, supplier, location, or data source is unavailable",
+              "c": "To avoid documenting the normal process",
+              "d": "To replace all human judgement with software"
+            },
+            "correct": "b",
+            "explanation": "Contingency planning protects continuity or recovery when a critical dependency fails.",
+            "review": "Lesson 5"
+          },
+          {
+            "question": "How should a business use a systems checklist?",
+            "options": {
+              "a": "Identify gaps, assess impact and priority, and select an achievable improvement sequence.",
+              "b": "Treat the longest section as the most important.",
+              "c": "Implement every item immediately, regardless of relevance.",
+              "d": "Use it only after a serious failure."
+            },
+            "correct": "a",
+            "explanation": "A checklist supports diagnosis and prioritisation; it is not a requirement to implement every item.",
+            "review": "Lesson 5"
+          },
+          {
+            "question": "Scenario: Sales staff enter customer details in one file, but operations retypes the information into another. Errors occur during the hand-off. What is the best first improvement?",
+            "options": {
+              "a": "Tell operations staff to be more careful without changing the process.",
+              "b": "Stop measuring errors.",
+              "c": "Add a third spreadsheet as a backup entry step.",
+              "d": "Map the hand-off, define required information and ownership, and test a single shared or reliably transferred record."
+            },
+            "correct": "d",
+            "explanation": "The hand-off and duplicate record are system problems. Mapping information, ownership, and transfer addresses the cause.",
+            "review": "Lessons 3–5"
+          },
+          {
+            "question": "Scenario: A business tests a new appointment-confirmation procedure for two weeks. Missed appointments fall, but customers report that one message is confusing. What should happen next in the improvement cycle?",
+            "options": {
+              "a": "Abandon all procedures.",
+              "b": "Ignore the customer feedback because the primary measure improved.",
+              "c": "Review both results, revise the confusing message, update the procedure, and test or standardise the improvement.",
+              "d": "Change several unrelated processes at the same time."
+            },
+            "correct": "c",
+            "explanation": "Review should consider multiple forms of evidence, then revise and standardise or retest the method.",
+            "review": "Lesson 6"
+          }
+        ],
+        "pass_mark": 80,
+        "max_attempts": 2,
+        "show_feedback": true,
+        "randomize": false,
+        "duration": "15 minutes",
+        "estimated_duration": 15
+      }
+    },
+    {
+      "title": "Create Value, Market It, and Grow Sales",
+      "slug": "building-better-business-customer-value-growth",
+      "subtitle": "Create customer value, strengthen differentiation, and build measurable marketing and sales growth.",
+      "description": "Customers do not buy a list of features; they buy a useful result, a better experience, or relief from a problem. This course helps you express that value clearly. You will translate features into benefits, identify service behaviours that create perceived indifference, define meaningful differentiation, decide what to reinvent, keep, or improve, calculate the three main drivers of turnover, assess marketing and sales discipline, and design a simple digital customer journey. The course is adapted from the products, services, marketing, sales, and digital-marketing sections of the supplied *Building Better Businesses Workbook*.[1]\n\nCourse outcome: You will finish with a Customer Growth Plan that connects a stronger offer, a compelling message, reliable service, measurable revenue drivers, and a trackable campaign.",
+      "category": "Marketing",
+      "level": "Beginner",
+      "duration": "90–120 minutes",
+      "language": "English",
+      "price": 0,
+      "status": "published",
+      "featured": false,
+      "certificate_enabled": true,
+      "learning_outcomes": [
+        "Distinguish features from benefits",
+        "Write a customer-centred sales message",
+        "Identify and remove sources of perceived indifference",
+        "State a credible point of differentiation",
+        "Decide what to reinvent, keep, and improve",
+        "Calculate turnover and model growth scenarios",
+        "Evaluate basic marketing and sales performance",
+        "And design a segmented digital customer journey"
+      ],
+      "target_audience": "Business owners, marketers, sales professionals, and managers responsible for offers, customer experience, or revenue growth.",
+      "requirements": "Basic calculator use is helpful. Bring information about a real offer, customer segment, and recent sales or marketing activity.",
+      "sort_order": 103,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Turn Features into Customer Value",
+          "slug": "turn-features-into-customer-value",
+          "description": "The workbook illustrates how a product or service feature should be translated into an advantage and then into a compelling sales message.[1] The distinctions are simple but important.",
+          "content_html": "<h2>1.1 Feature, advantage, benefit, and message</h2>\n<p>The workbook illustrates how a product or service feature should be translated into an advantage and then into a compelling sales message.[1] The distinctions are simple but important.</p>\n<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>Question answered</th>\n<th>Example: same-day bookkeeping update</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Feature</strong></td>\n<td>What is included or how does it work?</td>\n<td>Transactions are updated by the end of each business day.</td>\n</tr>\n<tr>\n<td><strong>Advantage</strong></td>\n<td>What does the feature allow?</td>\n<td>Financial records remain current.</td>\n</tr>\n<tr>\n<td><strong>Benefit</strong></td>\n<td>Why does that matter to this customer?</td>\n<td>The owner can make decisions without waiting for month-end corrections.</td>\n</tr>\n<tr>\n<td><strong>Compelling message</strong></td>\n<td>How do we connect the feature and benefit in customer language?</td>\n<td>“Make decisions with current numbers: your transactions are updated every business day.”</td>\n</tr>\n</tbody>\n</table>\n<p>A benefit depends on the customer. The same feature may create speed for one customer, confidence for another, lower cost for a third, or convenience for a fourth. Do not assume; use evidence from customer conversations, objections, reviews, and behaviour.</p>\n<h2>1.2 Use the “so what?” chain</h2>\n<p>After naming a feature, ask <strong>“So what does that allow?”</strong> Continue until the answer reaches a meaningful customer outcome.</p>\n<blockquote>\n<p><strong>Feature:</strong> Our software sends automatic appointment reminders.<br>\n<strong>So what?</strong> Customers are less likely to forget.<br>\n<strong>So what?</strong> They avoid missed appointments and rebooking delays.<br>\n<strong>Benefit:</strong> Greater convenience and faster progress toward the service outcome.</p>\n</blockquote>\n<h3>Activity 1A: Feature–benefit–message table</h3>\n<p>Complete the table for one major product or service.</p>\n<table>\n<thead>\n<tr>\n<th>Feature</th>\n<th>Advantage: what it allows</th>\n<th>Customer benefit: why it matters</th>\n<th>Evidence that customers value it</th>\n<th>Compelling message</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Read each message from the customer’s perspective. Remove jargon, unsupported claims, and features that do not connect to a relevant result.</p>\n<h2>1.3 Build one concise value proposition</h2>\n<p>Use the following structure:</p>\n<blockquote>\n<p><strong>For [specific customer] who needs [problem or desired result], our [offer] provides [primary benefit]. Unlike [common alternative], we [credible difference or method], demonstrated by [proof].</strong></p>\n</blockquote>\n<h3>Activity 1B: Value proposition</h3>\n<table>\n<thead>\n<tr>\n<th>Component</th>\n<th>Your response</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Specific customer</td>\n<td></td>\n</tr>\n<tr>\n<td>Need or desired result</td>\n<td></td>\n</tr>\n<tr>\n<td>Offer</td>\n<td></td>\n</tr>\n<tr>\n<td>Primary benefit</td>\n<td></td>\n</tr>\n<tr>\n<td>Common alternative</td>\n<td></td>\n</tr>\n<tr>\n<td>Credible difference</td>\n<td></td>\n</tr>\n<tr>\n<td>Proof</td>\n<td></td>\n</tr>\n<tr>\n<td>Final value proposition</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 2,
+          "title": "Remove Perceived Indifference",
+          "slug": "remove-perceived-indifference",
+          "description": "The workbook uses a nineteen-point checklist to reveal behaviours that may make customers feel unimportant: slow or careless telephone handling, unexplained waits, late arrivals, missed promises, poor updates, weak ownership of problems, absent follow-up, and failure to thank customers or team members.[1]",
+          "content_html": "<h2>2.1 Small signals shape the customer’s judgement</h2>\n<p>The workbook uses a nineteen-point checklist to reveal behaviours that may make customers feel unimportant: slow or careless telephone handling, unexplained waits, late arrivals, missed promises, poor updates, weak ownership of problems, absent follow-up, and failure to thank customers or team members.[1]</p>\n<blockquote>\n<p><strong>Perceived indifference</strong> occurs when the customer interprets the business’s behaviour as a lack of interest or care, even if no one intended that message.</p>\n</blockquote>\n<p>A technically correct service can still create a poor experience. A delay that is explained in advance may be acceptable; an unexplained delay can damage trust. A problem handed repeatedly between employees may be eventually solved, yet the customer remembers that no one appeared to own it.</p>\n<h2>2.2 Audit the customer experience</h2>\n<p>Mark each practice <strong>Consistent</strong>, <strong>Inconsistent</strong>, <strong>Absent</strong>, or <strong>Not relevant</strong>. Add evidence rather than relying only on opinion.</p>\n<h3>Activity 2A: Customer-experience audit</h3>\n<table>\n<thead>\n<tr>\n<th>Service practice</th>\n<th>Status</th>\n<th>Evidence or recent example</th>\n<th>Improvement needed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Calls or messages are acknowledged within an agreed time.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Permission is requested before a customer is placed on hold or transferred.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Customers are thanked for enquiries, visits, and purchases.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Meetings and deliveries occur when promised.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Customers are warned before a delay becomes a surprise.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>One person owns the issue until the customer knows the next step.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Price questions are explored before a standard answer is given.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Customers receive follow-up after purchase or delivery.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Relevant customers are kept informed about useful changes.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Complaints are recorded, resolved, and reviewed for patterns.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Team members are treated as internal customers and thanked for their contribution.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Select the three gaps most visible to customers.</p>\n<h3>Activity 2B: Define a service standard</h3>\n<p>A useful standard specifies the behaviour, timing, owner, and evidence.</p>\n<table>\n<thead>\n<tr>\n<th>Gap</th>\n<th>New service standard</th>\n<th>Owner</th>\n<th>Measure or evidence</th>\n<th>Start date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Avoid promises the business cannot reliably fulfil. A modest standard performed consistently is stronger than an impressive statement that is routinely broken.</p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 3,
+          "title": "Differentiate the Offer",
+          "slug": "differentiate-the-offer",
+          "description": "The workbook asks what makes the business different and how it separates itself from similar businesses.[1] A true point of differentiation must satisfy three tests.",
+          "content_html": "<h2>3.1 Difference is meaningful only when customers value it</h2>\n<p>The workbook asks what makes the business different and how it separates itself from similar businesses.[1] A true point of differentiation must satisfy three tests.</p>\n<table>\n<thead>\n<tr>\n<th>Test</th>\n<th>Question</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Relevant</strong></td>\n<td>Does the difference help the chosen customer achieve something important?</td>\n</tr>\n<tr>\n<td><strong>Credible</strong></td>\n<td>Can the business support the claim with a method, standard, capability, result, or evidence?</td>\n</tr>\n<tr>\n<td><strong>Distinctive</strong></td>\n<td>Is it meaningfully different from the customer’s other reasonable choices?</td>\n</tr>\n</tbody>\n</table>\n<p>“Quality service” and “we care” are usually too broad unless they are supported by a visible standard. A more credible statement might be: “Every service request receives a named owner and a documented next step within one business day.”</p>\n<h2>3.2 Study alternatives from the customer’s perspective</h2>\n<p>Alternatives include direct competitors, internal solutions, postponement, and doing nothing. A customer may choose a spreadsheet instead of software, ask an employee instead of a consultant, repair instead of replace, or delay the decision.</p>\n<h3>Activity 3A: Alternative and differentiation map</h3>\n<table>\n<thead>\n<tr>\n<th>Customer’s reasonable alternative</th>\n<th>What it does well</th>\n<th>Where it falls short for our ideal customer</th>\n<th>Our relevant and credible difference</th>\n<th>Proof</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 3B: Differentiation statement</h3>\n<blockquote>\n<p><strong>Our business is the better choice for [ideal customer] when [situation or priority] because we [specific difference], supported by [proof].</strong></p>\n<p><strong>Draft:</strong></p>\n</blockquote>\n<p>Ask three current customers why they chose you and what they would miss if the business disappeared. Compare their words with your draft before finalising it.</p>\n<h2>3.3 Reinvent, keep, improve, or retire</h2>\n<p>The workbook asks learners to decide what to reinvent, keep, and improve in products and services.[1] This course adds <strong>retire</strong> so that weak offers do not consume unlimited attention.</p>\n<table>\n<thead>\n<tr>\n<th>Decision</th>\n<th>Use when…</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Reinvent</strong></td>\n<td>The customer need remains important, but the current offer or delivery model no longer fits.</td>\n</tr>\n<tr>\n<td><strong>Keep</strong></td>\n<td>The offer creates value, fits the strategy, and performs reliably.</td>\n</tr>\n<tr>\n<td><strong>Improve</strong></td>\n<td>The offer is worthwhile but has a correctable weakness in value, margin, experience, or delivery.</td>\n</tr>\n<tr>\n<td><strong>Retire</strong></td>\n<td>The offer no longer fits, creates poor value or margin, or distracts from stronger opportunities.</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 3C: Offer portfolio decisions</h3>\n<table>\n<thead>\n<tr>\n<th>Product or service</th>\n<th style=\"text-align: right;\">Customer value</th>\n<th style=\"text-align: right;\">Financial value</th>\n<th style=\"text-align: right;\">Strategic fit</th>\n<th style=\"text-align: right;\">Delivery reliability</th>\n<th>Decision</th>\n<th>Next action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td style=\"text-align: right;\">1–5</td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 4,
+          "title": "Understand the Three Turnover Drivers",
+          "slug": "understand-the-three-turnover-drivers",
+          "description": "The workbook presents the following practical formula:[1]",
+          "content_html": "<h2>4.1 The basic relationship</h2>\n<p>The workbook presents the following practical formula:[1]</p>\n<blockquote>\n<p><strong>Turnover = number of customers × average number of dealings per customer × average value of each sale</strong></p>\n</blockquote>\n<p>The time period must be consistent. If customer count is annual, purchase frequency and average sale should also relate to the same year.</p>\n<h3>Example</h3>\n<table>\n<thead>\n<tr>\n<th>Driver</th>\n<th style=\"text-align: right;\">Baseline</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Customers</td>\n<td style=\"text-align: right;\">1,000</td>\n</tr>\n<tr>\n<td>Average dealings per customer</td>\n<td style=\"text-align: right;\">1.0</td>\n</tr>\n<tr>\n<td>Average sale</td>\n<td style=\"text-align: right;\">$100</td>\n</tr>\n<tr>\n<td><strong>Turnover</strong></td>\n<td style=\"text-align: right;\"><strong>$100,000</strong></td>\n</tr>\n</tbody>\n</table>\n<p>If customers rise by 10% and the other two drivers remain unchanged, turnover becomes $110,000. The same proportional result occurs if only dealings or average sale increases by 10%.</p>\n<p>If all three drivers rise by 10%, the combined factor is <strong>1.1 × 1.1 × 1.1 = 1.331</strong>. Turnover therefore increases by <strong>33.1%</strong>, not merely 10%, because the improvements multiply one another.</p>\n<h3>Activity 4A: Baseline turnover calculation</h3>\n<table>\n<thead>\n<tr>\n<th>Driver</th>\n<th style=\"text-align: right;\">Current value</th>\n<th>Data source</th>\n<th>Confidence: high/medium/low</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Number of customers</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Average dealings per customer</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Average sale</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Calculated turnover</strong></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Actual reported turnover</strong></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Difference to investigate</strong></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>A difference may reveal inconsistent definitions, missing sales, duplicate customers, refunds, tax treatment, or an incorrect period. Investigate rather than forcing the numbers to match.</p>\n<h2>4.2 Model realistic improvements</h2>\n<p>Do not assume every driver can increase without consequences. More customers may strain capacity. Greater purchase frequency must make sense for the need. A higher average sale must be supported by additional value, better packaging, or appropriate pricing.</p>\n<h3>Activity 4B: Growth scenarios</h3>\n<table>\n<thead>\n<tr>\n<th>Scenario</th>\n<th style=\"text-align: right;\">Customers</th>\n<th style=\"text-align: right;\">Dealings</th>\n<th style=\"text-align: right;\">Average sale</th>\n<th style=\"text-align: right;\">Resulting turnover</th>\n<th>Operational implication</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Current</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Improve customers only</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Improve dealings only</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Improve average sale only</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Balanced improvement</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Choose the scenario with the best balance of value, feasibility, margin, and delivery capacity.</p>\n<h3>Activity 4C: Driver action plan</h3>\n<table>\n<thead>\n<tr>\n<th>Driver</th>\n<th>Chosen improvement</th>\n<th>Customer benefit</th>\n<th>Main action</th>\n<th>Measure</th>\n<th>Owner</th>\n<th>Review date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Customers</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Dealings</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Average sale</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 5,
+          "title": "Build Marketing and Sales Discipline",
+          "slug": "build-marketing-and-sales-discipline",
+          "description": "The workbook’s marketing-performance analysis asks learners to examine lead follow-up, professionalism, customer service, planned promotions, customer knowledge, prospecting, close rates, customer-base management, referral sources, and information systems.[1] These practices form a connected path rather than isolated tactics.",
+          "content_html": "<h2>5.1 Marketing creates and develops opportunity; sales advances a decision</h2>\n<p>The workbook’s marketing-performance analysis asks learners to examine lead follow-up, professionalism, customer service, planned promotions, customer knowledge, prospecting, close rates, customer-base management, referral sources, and information systems.[1] These practices form a connected path rather than isolated tactics.</p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th>Main question</th>\n<th>Example measure</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Target</td>\n<td>Are we focusing on customers who fit?</td>\n<td>Percentage of enquiries matching the ideal-customer profile</td>\n</tr>\n<tr>\n<td>Attract</td>\n<td>Are appropriate people noticing and responding?</td>\n<td>Qualified enquiries by source</td>\n</tr>\n<tr>\n<td>Engage</td>\n<td>Are we learning the customer’s need?</td>\n<td>Discovery conversations completed</td>\n</tr>\n<tr>\n<td>Advance</td>\n<td>Is there a clear next step?</td>\n<td>Proposals, trials, or appointments agreed</td>\n</tr>\n<tr>\n<td>Decide</td>\n<td>Are suitable opportunities becoming customers?</td>\n<td>Close rate and lost-sale reasons</td>\n</tr>\n<tr>\n<td>Deliver</td>\n<td>Does the experience match the promise?</td>\n<td>On-time delivery and customer feedback</td>\n</tr>\n<tr>\n<td>Retain and grow</td>\n<td>Do customers return, refer, or expand?</td>\n<td>Repeat rate, dealings, referrals, and average sale</td>\n</tr>\n</tbody>\n</table>\n<h2>5.2 Assess the current discipline</h2>\n<p>Rate performance from <strong>1 (poor)</strong> to <strong>8 (strong)</strong>, following the workbook’s scale.</p>\n<h3>Activity 5A: Marketing and sales scorecard</h3>\n<table>\n<thead>\n<tr>\n<th>Performance area</th>\n<th style=\"text-align: right;\">Rating, 1–8</th>\n<th>Evidence</th>\n<th>Improvement action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Follow-up of sales leads</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Professionalism and message consistency</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Service to existing customers</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Regular planned promotions</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Knowledge of customer needs</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Review of campaign results</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Regular prospecting</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Appointment or proposal-to-close rate</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Methodical management of current customers</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Development of referral relationships</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Sales information by product, segment, source, and stage</td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Select one weak stage that limits the entire path. For example, more promotion will not solve poor follow-up, and better closing will not solve weak customer fit.</p>\n<h2>5.3 Give every suitable opportunity a next step</h2>\n<p>A sales conversation should finish with clarity. A “next-step agreement” may be a second meeting, a proposal date, a trial, required information, or a respectful close. Avoid repeated follow-up with no agreed purpose.</p>\n<h3>Activity 5B: Simple opportunity tracker</h3>\n<table>\n<thead>\n<tr>\n<th>Opportunity</th>\n<th>Fit</th>\n<th>Need</th>\n<th>Current stage</th>\n<th>Agreed next step</th>\n<th>Owner</th>\n<th>Due date</th>\n<th>Outcome or learning</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 6,
+          "title": "Design a Digital Customer Journey",
+          "slug": "design-a-digital-customer-journey",
+          "description": "The workbook defines digital marketing as promotion using electronic devices or the internet and describes a six-step flow: track customer behaviour, choose content, choose where it appears, define who sees it, deliver and test the content, and track interactions across the journey.[1]",
+          "content_html": "<h2>6.1 Digital marketing is more than choosing a channel</h2>\n<p>The workbook defines digital marketing as promotion using electronic devices or the internet and describes a six-step flow: track customer behaviour, choose content, choose where it appears, define who sees it, deliver and test the content, and track interactions across the journey.[1]</p>\n<table>\n<thead>\n<tr>\n<th>Workbook step</th>\n<th>Planning question</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Track customer behaviour</td>\n<td>What ethical and relevant behaviour or event will help us understand interest?</td>\n</tr>\n<tr>\n<td>Choose content</td>\n<td>What message or asset will help this segment take the next useful action?</td>\n</tr>\n<tr>\n<td>Choose placement</td>\n<td>Which channel or touchpoint fits the customer’s context?</td>\n</tr>\n<tr>\n<td>Define segments</td>\n<td>Which people share a relevant need, behaviour, or characteristic?</td>\n</tr>\n<tr>\n<td>Deliver and test</td>\n<td>What will we send or display, and what variation will we test?</td>\n</tr>\n<tr>\n<td>Track interactions</td>\n<td>How will we connect touchpoints and know what happened next?</td>\n</tr>\n</tbody>\n</table>\n<p>Collect only data that the business has a legitimate reason and appropriate permission to use. The objective is to improve relevance and service, not to gather information without purpose.</p>\n<h2>6.2 Begin with one segment and one next action</h2>\n<p>A segment is a group that shares characteristics relevant to the campaign. “Everyone aged 18–65” is rarely useful. “Existing customers who purchased the starter service six to nine months ago and have not adopted the maintenance service” is more actionable.</p>\n<h3>Activity 6A: One-campaign customer journey</h3>\n<table>\n<thead>\n<tr>\n<th>Campaign element</th>\n<th>Your plan</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Business objective</td>\n<td></td>\n</tr>\n<tr>\n<td>Customer segment</td>\n<td></td>\n</tr>\n<tr>\n<td>Customer need or trigger</td>\n<td></td>\n</tr>\n<tr>\n<td>Promise or core message</td>\n<td></td>\n</tr>\n<tr>\n<td>Proof or supporting content</td>\n<td></td>\n</tr>\n<tr>\n<td>Primary channel</td>\n<td></td>\n</tr>\n<tr>\n<td>Supporting channel</td>\n<td></td>\n</tr>\n<tr>\n<td>Desired next action</td>\n<td></td>\n</tr>\n<tr>\n<td>Landing, booking, or response destination</td>\n<td></td>\n</tr>\n<tr>\n<td>Test variation</td>\n<td></td>\n</tr>\n<tr>\n<td>Measure of attention</td>\n<td></td>\n</tr>\n<tr>\n<td>Measure of action</td>\n<td></td>\n</tr>\n<tr>\n<td>Measure of business result</td>\n<td></td>\n</tr>\n<tr>\n<td>Follow-up step</td>\n<td></td>\n</tr>\n<tr>\n<td>Owner and campaign dates</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>6.3 Measure the journey, not only attention</h2>\n<p>Attention measures such as views or clicks can help diagnose performance, but they are not the final business result. Connect them to qualified enquiries, purchases, repeat dealings, average sale, retention, or another relevant outcome.</p>\n<h3>Activity 6B: Campaign measurement chain</h3>\n<table>\n<thead>\n<tr>\n<th>Journey stage</th>\n<th>Measure</th>\n<th style=\"text-align: right;\">Baseline</th>\n<th style=\"text-align: right;\">Target</th>\n<th>Data source</th>\n<th>Review date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Reached the intended segment</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Engaged with the message</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Took the next action</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Became a qualified opportunity</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Purchased or progressed</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Repeated, expanded, or referred</td>\n<td></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h1>Course capstone: Customer Growth Plan</h1>\n<p>Complete the plan with decisions from the course.</p>\n<h2>Part 1: Offer and value</h2>\n<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>Final decision</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ideal customer and need</td>\n<td></td>\n</tr>\n<tr>\n<td>Primary benefit</td>\n<td></td>\n</tr>\n<tr>\n<td>Compelling message</td>\n<td></td>\n</tr>\n<tr>\n<td>Credible point of differentiation</td>\n<td></td>\n</tr>\n<tr>\n<td>Proof</td>\n<td></td>\n</tr>\n<tr>\n<td>Offer to reinvent, keep, improve, or retire</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Part 2: Customer experience</h2>\n<table>\n<thead>\n<tr>\n<th>Perceived-indifference risk</th>\n<th>New service standard</th>\n<th>Owner</th>\n<th>Measure</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3.</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Part 3: Growth model</h2>\n<table>\n<thead>\n<tr>\n<th>Measure</th>\n<th style=\"text-align: right;\">Current</th>\n<th style=\"text-align: right;\">90-day target</th>\n<th>Main action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Customers</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Dealings per customer</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Average sale</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Turnover</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Part 4: Campaign and sales follow-through</h2>\n<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>Decision</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Campaign segment</td>\n<td></td>\n</tr>\n<tr>\n<td>Message and content</td>\n<td></td>\n</tr>\n<tr>\n<td>Channel</td>\n<td></td>\n</tr>\n<tr>\n<td>Desired next action</td>\n<td></td>\n</tr>\n<tr>\n<td>Lead owner and follow-up standard</td>\n<td></td>\n</tr>\n<tr>\n<td>Business-result measure</td>\n<td></td>\n</tr>\n<tr>\n<td>Launch date</td>\n<td></td>\n</tr>\n<tr>\n<td>Review date</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Capstone quality check</h2>\n<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>Yes/Not yet</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>The message leads with a customer benefit rather than a list of features.</td>\n<td></td>\n</tr>\n<tr>\n<td>The differentiation is relevant, credible, and distinctive.</td>\n<td></td>\n</tr>\n<tr>\n<td>Service standards identify behaviour, ownership, and evidence.</td>\n<td></td>\n</tr>\n<tr>\n<td>Offer decisions consider customer value, financial value, fit, and delivery.</td>\n<td></td>\n</tr>\n<tr>\n<td>Turnover uses a consistent time period and reliable definitions.</td>\n<td></td>\n</tr>\n<tr>\n<td>Growth actions remain deliverable at the proposed volume.</td>\n<td></td>\n</tr>\n<tr>\n<td>The campaign targets one meaningful segment and next action.</td>\n<td></td>\n</tr>\n<tr>\n<td>Measures connect attention to a business result.</td>\n<td></td>\n</tr>\n<tr>\n<td>Sales follow-up has an owner and timing standard.</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Put the learning into action</h2>\n<p>Within the next five business days, speak with three customers or recent prospects. Test the words in your value proposition and differentiation statement. Ask what result matters most, what nearly stopped the purchase, and what made the business feel different. Record their language and revise your message before launching the campaign.</p>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        }
+      ],
+      "quiz": {
+        "title": "Create Value, Market It, and Grow Sales — Final Quiz",
+        "slug": "course-3-final-quiz",
+        "description": "Complete this ten-question assessment after finishing all six course lessons. A score of 80% is required to pass.",
+        "questions": [
+          {
+            "question": "Which statement is a benefit rather than a feature?",
+            "options": {
+              "a": "“You can restore your current records quickly after a device failure, reducing disruption.”",
+              "b": "“The service agreement is twelve pages long.”",
+              "c": "“The software includes automated daily backups.”",
+              "d": "“The package contains three user accounts.”"
+            },
+            "correct": "a",
+            "explanation": "It states the useful customer outcome created by the backup feature.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Which sales message is most customer-centred?",
+            "options": {
+              "a": "“Our platform uses version 8.4 of our proprietary architecture.”",
+              "b": "“We have many excellent features.”",
+              "c": "“See today’s stock position in one view so you can reorder before a popular item runs out.”",
+              "d": "“We are passionate and innovative.”"
+            },
+            "correct": "c",
+            "explanation": "It connects a capability to a specific operational benefit in customer language.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Which behaviour is most likely to create perceived indifference?",
+            "options": {
+              "a": "Warning the customer about a delay before the promised deadline",
+              "b": "Assigning one person to own the issue through resolution",
+              "c": "Following up after delivery to confirm the outcome",
+              "d": "Repeatedly transferring a customer without explaining who owns the next step"
+            },
+            "correct": "d",
+            "explanation": "Repeated hand-offs without ownership signal that the customer’s problem is not important to anyone.",
+            "review": "Lesson 2"
+          },
+          {
+            "question": "A strong point of differentiation should be:",
+            "options": {
+              "a": "Relevant to the target customer, credible, and meaningfully distinctive",
+              "b": "Based only on what the owner enjoys saying",
+              "c": "Impossible for the business to prove",
+              "d": "A generic claim such as “good quality” without a standard"
+            },
+            "correct": "a",
+            "explanation": "Differentiation must matter to the customer, withstand scrutiny, and separate the offer from alternatives.",
+            "review": "Lesson 3"
+          },
+          {
+            "question": "A business has 250 customers. Each customer buys an average of 1.6 times during the year, and the average sale is $80. What is annual turnover using the course formula?",
+            "options": {
+              "a": "$20,000",
+              "b": "$32,000",
+              "c": "$40,000",
+              "d": "$50,000"
+            },
+            "correct": "b",
+            "explanation": "Turnover equals 250 × 1.6 × $80, which is $32,000.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "A business currently generates $100,000 in turnover. If customers, dealings per customer, and average sale each rise by exactly 10%, what is the resulting turnover?",
+            "options": {
+              "a": "$110,000",
+              "b": "$120,000",
+              "c": "$130,000",
+              "d": "$133,100"
+            },
+            "correct": "d",
+            "explanation": "The combined factor is 1.1 × 1.1 × 1.1 = 1.331, producing $133,100.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "A company generates many enquiries, but only a small percentage receive a timely response. Which action is the best first response?",
+            "options": {
+              "a": "Spend more on awareness advertising before investigating follow-up.",
+              "b": "Define lead ownership, response timing, qualification, and a next-step tracking process.",
+              "c": "Stop recording enquiry sources.",
+              "d": "Add more product features without speaking with prospects."
+            },
+            "correct": "b",
+            "explanation": "The current constraint is follow-up and opportunity management, not necessarily insufficient attention.",
+            "review": "Lesson 5"
+          },
+          {
+            "question": "Which description is the most actionable digital-marketing segment?",
+            "options": {
+              "a": "Everyone who uses the internet",
+              "b": "Adults",
+              "c": "Existing starter-plan customers who purchased six to nine months ago and have not adopted the maintenance service",
+              "d": "People who may like quality"
+            },
+            "correct": "c",
+            "explanation": "It identifies a relevant customer relationship, timing, behaviour, and offer gap.",
+            "review": "Lesson 6"
+          },
+          {
+            "question": "Scenario: A campaign receives many views but almost no qualified enquiries. What is the best interpretation and next step?",
+            "options": {
+              "a": "Views prove the campaign is profitable, so no review is needed.",
+              "b": "Stop all marketing permanently.",
+              "c": "Examine segment fit, message, proof, channel, and desired next action, then test a focused change while tracking qualified responses.",
+              "d": "Report views as sales."
+            },
+            "correct": "c",
+            "explanation": "Attention is an intermediate measure; the business should diagnose the path to qualified action and run a focused test.",
+            "review": "Lesson 6"
+          },
+          {
+            "question": "Scenario: Customers value a service, but delivery is inconsistent and margins are acceptable. Which offer-portfolio decision is most appropriate?",
+            "options": {
+              "a": "Keep it unchanged because customers value it.",
+              "b": "Reinvent the entire company.",
+              "c": "Retire it immediately without analysis.",
+              "d": "Improve the delivery system while protecting the valued benefit."
+            },
+            "correct": "d",
+            "explanation": "The offer creates customer and financial value, so the delivery weakness should be improved rather than ignored.",
+            "review": "Lessons 2–3"
+          }
+        ],
+        "pass_mark": 80,
+        "max_attempts": 2,
+        "show_feedback": true,
+        "randomize": false,
+        "duration": "15 minutes",
+        "estimated_duration": 15
+      }
+    },
+    {
+      "title": "Lead People, Shape Culture, and Execute the Plan",
+      "slug": "building-better-business-leadership-execution",
+      "subtitle": "Lead deliberately, shape a constructive culture, and turn strategy into accountable execution.",
+      "description": "Business plans are carried out through everyday leadership. What a leader says, rewards, ignores, decides, and does teaches people what is truly expected. This course helps you examine that impact, identify leadership capabilities that matter now, distinguish constructive from damaging behaviour, strengthen self-awareness and influence, and integrate the program’s work into a measurable 90-day action plan. The course is adapted from the people, culture, leadership, and Masterclass sections of the supplied *Building Better Businesses Workbook*.[1]\n\nCourse outcome: You will finish with a Leadership and Execution Plan that joins personal behaviour, team culture, strategic objectives, and accountable action.",
+      "category": "Leadership",
+      "level": "Beginner",
+      "duration": "90–120 minutes",
+      "language": "English",
+      "price": 0,
+      "status": "published",
+      "featured": false,
+      "certificate_enabled": true,
+      "learning_outcomes": [
+        "Analyse the impact of your words, values, decisions, and actions",
+        "Select leadership competencies relevant to the business’s current needs",
+        "Distinguish constructive and poor leadership behaviours",
+        "Use self-awareness, listening, emotional regulation, and trust to influence others",
+        "Define practical culture commitments",
+        "Separate strategic objectives from strategies and actions",
+        "And create an owned, timed, measurable 90-day plan"
+      ],
+      "target_audience": "Business owners, managers, supervisors, project leaders, and emerging leaders responsible for people and execution.",
+      "requirements": "No prior leadership qualification is required. Learners should be willing to reflect on their own behaviour and a current business plan.",
+      "sort_order": 104,
+      "lessons": [
+        {
+          "number": 1,
+          "title": "Understand Your Leadership Impact",
+          "slug": "understand-your-leadership-impact",
+          "description": "The workbook asks learners to examine their impact on others through words, values, decisions, and actions.[1] People observe whether these signals reinforce one another. A leader may say that customer quality matters, but if speed is rewarded regardless of errors, the reward becomes the stronger message.",
+          "content_html": "<h2>1.1 Leadership is experienced through signals</h2>\n<p>The workbook asks learners to examine their impact on others through <strong>words, values, decisions, and actions</strong>.[1] People observe whether these signals reinforce one another. A leader may say that customer quality matters, but if speed is rewarded regardless of errors, the reward becomes the stronger message.</p>\n<table>\n<thead>\n<tr>\n<th>Signal</th>\n<th>What people notice</th>\n<th>Reflection question</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Words</strong></td>\n<td>Tone, clarity, questions, promises, feedback, and repeated messages</td>\n<td>What do I talk about most, and what do I avoid?</td>\n</tr>\n<tr>\n<td><strong>Values</strong></td>\n<td>Principles visible when choices become difficult</td>\n<td>Which value did my latest difficult decision demonstrate?</td>\n</tr>\n<tr>\n<td><strong>Decisions</strong></td>\n<td>Priorities, trade-offs, allocation of time and resources</td>\n<td>What do my decisions teach people to prioritise?</td>\n</tr>\n<tr>\n<td><strong>Actions</strong></td>\n<td>Follow-through, habits, attention, intervention, and example</td>\n<td>Where is my behaviour inconsistent with my stated expectation?</td>\n</tr>\n</tbody>\n</table>\n<p>The objective is not to appear perfect. It is to recognise that repeated signals shape trust and behaviour.</p>\n<h2>1.2 Identify intended and actual impact</h2>\n<h3>Activity 1A: Leadership-impact reflection</h3>\n<table>\n<thead>\n<tr>\n<th>Dimension</th>\n<th>Impact I intend</th>\n<th>What people may currently experience</th>\n<th>Evidence</th>\n<th>One adjustment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>My words</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>My values in action</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>My decisions</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>My follow-through</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>My response under pressure</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Choose two people who experience your leadership differently—for example, a direct report and a peer. Ask each person: <strong>“What should I continue, start, and stop doing to help you perform well?”</strong> Listen without defending. Record themes rather than debating individual phrases.</p>\n<h2>1.3 Match style to context without abandoning values</h2>\n<p>The workbook invites reflection on collaborative, authoritarian, and laissez-faire leadership styles.[1] No single label describes every effective response. Urgent safety decisions may require direct instruction. Complex improvement work may require collaboration. Delegated expert work may require autonomy with clear outcomes and checkpoints.</p>\n<table>\n<thead>\n<tr>\n<th>Situation</th>\n<th>Useful leadership response</th>\n<th>Risk to avoid</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Immediate danger or severe time pressure</td>\n<td>Give clear direction, roles, and confirmation</td>\n<td>Remaining controlling after the urgent need has passed</td>\n</tr>\n<tr>\n<td>Complex problem with distributed knowledge</td>\n<td>Invite evidence, challenge assumptions, and decide visibly</td>\n<td>Endless consultation with no decision</td>\n</tr>\n<tr>\n<td>Capable person owns a stable result</td>\n<td>Define outcome and boundaries, then allow autonomy</td>\n<td>Abandoning support or review</td>\n</tr>\n<tr>\n<td>New employee or unfamiliar task</td>\n<td>Provide structure, demonstration, practice, and feedback</td>\n<td>Confusing low experience with low potential</td>\n</tr>\n<tr>\n<td>Performance or conduct problem</td>\n<td>Address facts promptly, clarify expectations, and agree next steps</td>\n<td>Avoidance, public humiliation, or vague criticism</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 1B: Context choice</h3>\n<p>Choose one current leadership situation.</p>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Your response</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Situation</td>\n<td></td>\n</tr>\n<tr>\n<td>People affected</td>\n<td></td>\n</tr>\n<tr>\n<td>Urgency and risk</td>\n<td></td>\n</tr>\n<tr>\n<td>Knowledge held by others</td>\n<td></td>\n</tr>\n<tr>\n<td>Appropriate leadership response</td>\n<td></td>\n</tr>\n<tr>\n<td>Value that must remain visible</td>\n<td></td>\n</tr>\n<tr>\n<td>Decision or conversation date</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 2,
+          "title": "Build the Competencies the Business Needs",
+          "slug": "build-the-competencies-the-business-needs",
+          "description": "The workbook presents frequently used leadership competencies such as coaching, team building, strategic thinking, communication, relationships and influence, customer focus, change management, leadership, self-development, commercial acumen, decision-making, visioning, ethics, listening, innovation, and persuasion.[1] It also lists behaviours including humility, continuous learning, trust, courage, emotional intelligence, accountability, compassion, deep listening, integrity, discipline, and intentionality.[1]",
+          "content_html": "<h2>2.1 Competencies become useful through behaviour</h2>\n<p>The workbook presents frequently used leadership competencies such as coaching, team building, strategic thinking, communication, relationships and influence, customer focus, change management, leadership, self-development, commercial acumen, decision-making, visioning, ethics, listening, innovation, and persuasion.[1] It also lists behaviours including humility, continuous learning, trust, courage, emotional intelligence, accountability, compassion, deep listening, integrity, discipline, and intentionality.[1]</p>\n<p>A competency is not a label to display. It is a capability that can be seen in repeated behaviour and results.</p>\n<table>\n<thead>\n<tr>\n<th>Competency</th>\n<th>Observable behaviour</th>\n<th>Possible evidence</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Coaching</td>\n<td>Uses questions, practice, and feedback to improve another person’s capability</td>\n<td>Skill improvement and reduced dependence</td>\n</tr>\n<tr>\n<td>Strategic thinking</td>\n<td>Connects current choices to future direction and trade-offs</td>\n<td>Priorities align with the vision</td>\n</tr>\n<tr>\n<td>Communication</td>\n<td>Makes expectations, reasons, and next steps understandable</td>\n<td>Fewer avoidable misunderstandings</td>\n</tr>\n<tr>\n<td>Customer focus</td>\n<td>Uses customer needs and evidence in decisions</td>\n<td>Service and offer changes linked to feedback</td>\n</tr>\n<tr>\n<td>Decision-making</td>\n<td>Defines the issue, uses evidence, decides, and communicates</td>\n<td>Timely decisions with visible ownership</td>\n</tr>\n<tr>\n<td>Listening</td>\n<td>Seeks meaning, checks understanding, and does not prepare a defence while others speak</td>\n<td>People report being heard; risks surface earlier</td>\n</tr>\n<tr>\n<td>Accountability</td>\n<td>Names commitments, owners, measures, and consequences</td>\n<td>Actions close on time or are renegotiated visibly</td>\n</tr>\n<tr>\n<td>Change leadership</td>\n<td>Explains why, involves affected people, manages transition, and reinforces the new method</td>\n<td>Adoption and performance improve after change</td>\n</tr>\n</tbody>\n</table>\n<h2>2.2 Select, do not collect</h2>\n<p>Choose competencies based on the business’s next stage and current gaps. A leader who chooses ten priorities is unlikely to practise any of them deliberately.</p>\n<h3>Activity 2A: Competency self-assessment</h3>\n<p>Rate current capability from <strong>1 (early development)</strong> to <strong>5 (strong and consistent)</strong> and importance for the next 12 months from <strong>1 (low)</strong> to <strong>5 (critical)</strong>.</p>\n<table>\n<thead>\n<tr>\n<th>Competency</th>\n<th style=\"text-align: right;\">Current capability</th>\n<th style=\"text-align: right;\">Importance</th>\n<th style=\"text-align: right;\">Development gap</th>\n<th>Evidence or example</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Coaching</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Team building</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Strategic thinking</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Communication</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Relationships and influence</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Customer focus</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Change leadership</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Decision-making</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Listening</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>Accountability and follow-through</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Choose two competencies with high importance and a meaningful development gap.</p>\n<h3>Activity 2B: Behavioural development plan</h3>\n<table>\n<thead>\n<tr>\n<th>Priority competency</th>\n<th>Behaviour to practise</th>\n<th>Situation in which it will be practised</th>\n<th>Feedback or measure</th>\n<th>Practice frequency</th>\n<th>Review date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>A useful plan says “summarise the speaker’s concern before offering a view in each weekly one-to-one,” not merely “be a better listener.”</p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 3,
+          "title": "Shape a Constructive Culture",
+          "slug": "shape-a-constructive-culture",
+          "description": "The workbook describes constructive culture through teamwork, innovation, empowerment, knowledge sharing, customer focus, and an environment that remains a good place to work under pressure.[1] Culture is not created by values displayed on a wall alone. It is reinforced through hiring, onboarding, meetings, goals, recognition, decisions, procedures, informal stories, and the conduct leaders tolerate.",
+          "content_html": "<h2>3.1 Culture is reinforced by repeated behaviour and systems</h2>\n<p>The workbook describes constructive culture through teamwork, innovation, empowerment, knowledge sharing, customer focus, and an environment that remains a good place to work under pressure.[1] Culture is not created by values displayed on a wall alone. It is reinforced through hiring, onboarding, meetings, goals, recognition, decisions, procedures, informal stories, and the conduct leaders tolerate.</p>\n<blockquote>\n<p><strong>A practical definition:</strong> Culture is the pattern of behaviour people learn is expected, rewarded, and safe in this business.</p>\n</blockquote>\n<h2>3.2 Distinguish constructive and poor leadership</h2>\n<p>The workbook asks learners to compare good and poor leadership through people skills, motivation, integrity, action, and improvement.[1]</p>\n<table>\n<thead>\n<tr>\n<th>Constructive behaviour</th>\n<th>Poor alternative</th>\n<th>Likely effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Clarifies outcomes and boundaries</td>\n<td>Gives vague instructions, then criticises the result</td>\n<td>Confusion and risk avoidance</td>\n</tr>\n<tr>\n<td>Addresses facts and behaviour respectfully</td>\n<td>Attacks character or avoids the issue</td>\n<td>Fear, resentment, or repeated problems</td>\n</tr>\n<tr>\n<td>Invites ideas and explains decisions</td>\n<td>Pretends to consult after the decision is fixed</td>\n<td>Cynicism and reduced participation</td>\n</tr>\n<tr>\n<td>Admits uncertainty or error</td>\n<td>Protects ego and blames others</td>\n<td>Hidden risks and weak learning</td>\n</tr>\n<tr>\n<td>Delegates authority with accountability</td>\n<td>Micromanages or abandons</td>\n<td>Dependence or uncontrolled variation</td>\n</tr>\n<tr>\n<td>Recognises useful contribution</td>\n<td>Notices only mistakes</td>\n<td>Reduced motivation and discretionary effort</td>\n</tr>\n<tr>\n<td>Follows through on commitments</td>\n<td>Changes priorities without explanation</td>\n<td>Low trust and initiative fatigue</td>\n</tr>\n</tbody>\n</table>\n<h2>3.3 Use Stop–Start–More–Less</h2>\n<p>The workbook’s constructive-culture activity asks what the team should stop doing, start doing, do more of, and do less of.[1] This method is simple, but commitments should be observable.</p>\n<h3>Activity 3A: Culture reset</h3>\n<table>\n<thead>\n<tr>\n<th>Decision</th>\n<th>Behaviour</th>\n<th>Why it matters</th>\n<th>Where it will be visible</th>\n<th>Owner or role model</th>\n<th>Review evidence</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Stop</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Start</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Do more</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td><strong>Do less</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>3.4 Reinforce the change through a team practice</h2>\n<p>A culture commitment becomes more credible when a routine or system supports it.</p>\n<table>\n<thead>\n<tr>\n<th>Culture commitment</th>\n<th>Reinforcing team practice</th>\n<th>Frequency</th>\n<th>Evidence</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Raise risks earlier</td>\n<td>Begin the weekly meeting with emerging risks and help needed</td>\n<td>Weekly</td>\n<td>Risks recorded with owners</td>\n</tr>\n<tr>\n<td>Learn from errors</td>\n<td>Review one process failure without blame and update the procedure</td>\n<td>Monthly</td>\n<td>Improvement log and new version</td>\n</tr>\n<tr>\n<td>Strengthen customer focus</td>\n<td>Share one customer insight and one action</td>\n<td>Fortnightly</td>\n<td>Decision or experiment recorded</td>\n</tr>\n<tr>\n<td>Improve recognition</td>\n<td>End each team meeting with one specific contribution acknowledged</td>\n<td>Weekly</td>\n<td>Recognition is specific and distributed</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 3B: Six-month culture result</h3>\n<blockquote>\n<p><strong>In six months, our workplace will be more constructive because people consistently…</strong></p>\n</blockquote>\n<p>Name three observable signs that would prove the change.</p>\n<table>\n<thead>\n<tr>\n<th>Sign of progress</th>\n<th style=\"text-align: right;\">Current baseline</th>\n<th style=\"text-align: right;\">Six-month target</th>\n<th>How it will be observed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n<tr>\n<td>3.</td>\n<td style=\"text-align: right;\"></td>\n<td style=\"text-align: right;\"></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 4,
+          "title": "Use Self-Awareness and Influence",
+          "slug": "use-self-awareness-and-influence",
+          "description": "The workbook’s leadership reading emphasises self-awareness, awareness of others, management of one’s own emotions, support for others, trust, context, influence beyond formal authority, and the need to leave ego at the door.[1] These capabilities matter because leaders often need cooperation from customers, peers, specialists, partners, and employees they cannot simply command.",
+          "content_html": "<h2>4.1 Emotional capability supports practical leadership</h2>\n<p>The workbook’s leadership reading emphasises self-awareness, awareness of others, management of one’s own emotions, support for others, trust, context, influence beyond formal authority, and the need to leave ego at the door.[1] These capabilities matter because leaders often need cooperation from customers, peers, specialists, partners, and employees they cannot simply command.</p>\n<table>\n<thead>\n<tr>\n<th>Capability</th>\n<th>Practical behaviour</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Self-awareness</td>\n<td>Notices emotional state, assumptions, triggers, and likely impact before acting</td>\n</tr>\n<tr>\n<td>Awareness of others</td>\n<td>Observes verbal and non-verbal signals and checks understanding</td>\n</tr>\n<tr>\n<td>Self-regulation</td>\n<td>Creates a pause, chooses an appropriate response, and avoids impulsive escalation</td>\n</tr>\n<tr>\n<td>Empathy</td>\n<td>Seeks to understand another person’s perspective without automatically agreeing</td>\n</tr>\n<tr>\n<td>Influence</td>\n<td>Connects the proposal to shared interests, evidence, trust, and context</td>\n</tr>\n<tr>\n<td>Humility</td>\n<td>Updates a view when stronger evidence appears and gives others appropriate credit</td>\n</tr>\n</tbody>\n</table>\n<h2>4.2 Prepare for a difficult conversation</h2>\n<p>A difficult conversation is more likely to be constructive when the leader separates observations from interpretations.</p>\n<table>\n<thead>\n<tr>\n<th>Element</th>\n<th>Weak approach</th>\n<th>Stronger approach</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Facts</td>\n<td>“You never care about deadlines.”</td>\n<td>“The last three reports arrived two to four days after the agreed date.”</td>\n</tr>\n<tr>\n<td>Impact</td>\n<td>“You make everything difficult.”</td>\n<td>“The delay prevents the customer update and creates weekend rework.”</td>\n</tr>\n<tr>\n<td>Inquiry</td>\n<td>“Why are you so disorganised?”</td>\n<td>“What is contributing to the delay from your perspective?”</td>\n</tr>\n<tr>\n<td>Expectation</td>\n<td>“Fix your attitude.”</td>\n<td>“From next week, the report is due at 3 p.m. Thursday; raise any risk by Tuesday.”</td>\n</tr>\n<tr>\n<td>Support</td>\n<td>“That is your problem.”</td>\n<td>“What information, authority, or practice do you need to meet the standard?”</td>\n</tr>\n<tr>\n<td>Follow-up</td>\n<td>No defined review</td>\n<td>Review the next three cycles together</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 4A: Difficult-conversation planner</h3>\n<table>\n<thead>\n<tr>\n<th>Prompt</th>\n<th>Your preparation</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Desired constructive outcome</td>\n<td></td>\n</tr>\n<tr>\n<td>Observable facts</td>\n<td></td>\n</tr>\n<tr>\n<td>Business or people impact</td>\n<td></td>\n</tr>\n<tr>\n<td>Assumptions I should test</td>\n<td></td>\n</tr>\n<tr>\n<td>The other person’s possible perspective</td>\n<td></td>\n</tr>\n<tr>\n<td>Opening question</td>\n<td></td>\n</tr>\n<tr>\n<td>Clear expectation or boundary</td>\n<td></td>\n</tr>\n<tr>\n<td>Support or choice available</td>\n<td></td>\n</tr>\n<tr>\n<td>Agreed next step and review</td>\n<td></td>\n</tr>\n<tr>\n<td>How I will regulate my own response</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>4.3 Influence without relying on authority</h2>\n<p>When formal authority is limited, examine the interests and evidence surrounding the decision.</p>\n<h3>Activity 4B: Influence map</h3>\n<table>\n<thead>\n<tr>\n<th>Stakeholder</th>\n<th>What matters to them?</th>\n<th>Concern or resistance</th>\n<th>Evidence they trust</th>\n<th>Shared interest</th>\n<th>Best involvement or message</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Influence is not manipulation. The other person should retain the ability to question the evidence, express concerns, and make choices within their role.</p>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 5,
+          "title": "Integrate the Business Plan",
+          "slug": "integrate-the-business-plan",
+          "description": "The workbook’s Masterclass brings market, products and services, organisation, people, technology, finance, and change into an integrated strategic plan.[1] It distinguishes strategic objectives from the strategies used to achieve them.",
+          "content_html": "<h2>5.1 Separate objectives, strategies, and actions</h2>\n<p>The workbook’s Masterclass brings market, products and services, organisation, people, technology, finance, and change into an integrated strategic plan.[1] It distinguishes strategic objectives from the strategies used to achieve them.</p>\n<table>\n<thead>\n<tr>\n<th>Planning level</th>\n<th>Meaning</th>\n<th>Example</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Objective</strong></td>\n<td>The result to be achieved</td>\n<td>Increase the share of revenue from ideal customers from 45% to 60% by year-end.</td>\n</tr>\n<tr>\n<td><strong>Strategy</strong></td>\n<td>The chosen approach for achieving the objective</td>\n<td>Focus acquisition and retention on two high-fit segments and strengthen referral partnerships.</td>\n</tr>\n<tr>\n<td><strong>Action</strong></td>\n<td>A specific task with an owner and date</td>\n<td>Interview five ideal customers and revise qualification criteria by 15 March.</td>\n</tr>\n<tr>\n<td><strong>Measure</strong></td>\n<td>Evidence used to judge progress or result</td>\n<td>Ideal-customer revenue share, qualified enquiries, and retention rate</td>\n</tr>\n</tbody>\n</table>\n<p>Objectives should be few enough to guide choices. Strategies should express deliberate choices, including what the business will not pursue. Actions should make the strategy operational.</p>\n<h2>5.2 Review the whole business</h2>\n<p>Complete only the rows relevant to your current stage, but examine the interactions. A marketing objective may require a service redesign, new capability, process capacity, technology, and cash.</p>\n<h3>Activity 5A: Integrated planning framework</h3>\n<table>\n<thead>\n<tr>\n<th>Business area</th>\n<th>Current issue or opportunity</th>\n<th>12-month objective</th>\n<th>Chosen strategy</th>\n<th>Main measure</th>\n<th>Important dependency</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Market and customers</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Products and services</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Sales and customer relationships</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Organisation and systems</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>People and capability</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Culture and leadership</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Technology</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Finance and cash flow</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Change and improvement</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>5.3 Test the plan for coherence</h2>\n<table>\n<thead>\n<tr>\n<th>Coherence question</th>\n<th>Finding or adjustment</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Does each objective support the purpose and vision from Course 1?</td>\n<td></td>\n</tr>\n<tr>\n<td>Do the systems from Course 2 support the promised customer result?</td>\n<td></td>\n</tr>\n<tr>\n<td>Can the offer and campaign from Course 3 be delivered at the planned volume?</td>\n<td></td>\n</tr>\n<tr>\n<td>Do people have the capability, time, authority, and tools required?</td>\n<td></td>\n</tr>\n<tr>\n<td>Are financial resources and cash timing understood?</td>\n<td></td>\n</tr>\n<tr>\n<td>Are objectives competing for the same scarce resource?</td>\n<td></td>\n</tr>\n<tr>\n<td>Which activity will we stop or postpone to protect these priorities?</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        },
+        {
+          "number": 6,
+          "title": "Execute and Review",
+          "slug": "execute-and-review",
+          "description": "The workbook repeatedly links strategy to action, responsibility, monitoring, team ownership, and review.[1] A 90-day plan creates a manageable horizon while preserving connection to longer-term direction.",
+          "content_html": "<h2>6.1 Turn the plan into a 90-day sequence</h2>\n<p>The workbook repeatedly links strategy to action, responsibility, monitoring, team ownership, and review.[1] A 90-day plan creates a manageable horizon while preserving connection to longer-term direction.</p>\n<p>Every important action should answer six questions.</p>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Planning field</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>What must be completed?</td>\n<td>Deliverable or result</td>\n</tr>\n<tr>\n<td>Why does it matter?</td>\n<td>Linked objective</td>\n</tr>\n<tr>\n<td>Who owns the result?</td>\n<td>One accountable owner</td>\n</tr>\n<tr>\n<td>When is it due?</td>\n<td>Date or milestone</td>\n</tr>\n<tr>\n<td>How will we know?</td>\n<td>Evidence or measure</td>\n</tr>\n<tr>\n<td>What could block it?</td>\n<td>Dependency, risk, or support need</td>\n</tr>\n</tbody>\n</table>\n<h2>6.2 Use one accountable owner</h2>\n<p>Several people may contribute, but one person should own the coordination and reporting for each action. “The team” is rarely a sufficient owner. Ownership does not mean doing every task personally; it means ensuring that the commitment is understood, resourced, progressed, and reported.</p>\n<h3>Activity 6A: 90-day action plan</h3>\n<table>\n<thead>\n<tr>\n<th>Priority</th>\n<th>90-day result</th>\n<th>Action or milestone</th>\n<th>Owner</th>\n<th>Due date</th>\n<th>Measure/evidence</th>\n<th>Dependency or risk</th>\n<th>Status</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>1</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>1</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>6.3 Establish a review rhythm</h2>\n<p>A review is not only a status report. It should identify evidence, obstacles, decisions, and learning.</p>\n<table>\n<thead>\n<tr>\n<th>Review level</th>\n<th>Suggested focus</th>\n<th>Useful questions</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Weekly action review</td>\n<td>Commitments due soon, obstacles, next actions</td>\n<td>What moved? What is blocked? What decision is needed?</td>\n</tr>\n<tr>\n<td>Monthly priority review</td>\n<td>Measures, milestones, resource conflicts, learning</td>\n<td>Are we achieving the intended result? What must change?</td>\n</tr>\n<tr>\n<td>End-of-cycle review</td>\n<td>Outcomes, lessons, process updates, next priorities</td>\n<td>What will we keep, stop, improve, or carry forward?</td>\n</tr>\n</tbody>\n</table>\n<h3>Activity 6B: Review design</h3>\n<table>\n<thead>\n<tr>\n<th>Review</th>\n<th>Timing</th>\n<th>Participants</th>\n<th>Inputs</th>\n<th>Decisions expected</th>\n<th>Record location</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Weekly action review</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Monthly priority review</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>90-day learning review</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>6.4 Respond constructively when a commitment slips</h2>\n<p>Missed commitments should not be ignored, but blame without diagnosis can hide the cause. Ask whether the result, ownership, authority, capability, resources, dependency, or priority changed. Agree on a correction, a new evidence-based date where justified, or a decision to stop the work.</p>\n<h3>Activity 6C: Recovery questions</h3>\n<table>\n<thead>\n<tr>\n<th>Question</th>\n<th>Notes for a current at-risk action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>What was agreed?</td>\n<td></td>\n</tr>\n<tr>\n<td>What actually occurred?</td>\n<td></td>\n</tr>\n<tr>\n<td>What evidence explains the gap?</td>\n<td></td>\n</tr>\n<tr>\n<td>Which assumption, dependency, or behaviour must change?</td>\n<td></td>\n</tr>\n<tr>\n<td>Is the action still important?</td>\n<td></td>\n</tr>\n<tr>\n<td>What is the corrected commitment?</td>\n<td></td>\n</tr>\n<tr>\n<td>Who needs to know?</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h1>Course capstone: Leadership and Execution Plan</h1>\n<h2>Part 1: Leadership priorities</h2>\n<table>\n<thead>\n<tr>\n<th>Priority competency or behaviour</th>\n<th>Current impact</th>\n<th>Desired behaviour</th>\n<th>Practice context</th>\n<th>Feedback or measure</th>\n<th>Review date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Part 2: Culture commitments</h2>\n<table>\n<thead>\n<tr>\n<th>Decision</th>\n<th>Observable behaviour</th>\n<th>Reinforcing practice</th>\n<th>Evidence in six months</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Stop</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Start</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>More</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Less</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Part 3: Integrated priorities</h2>\n<table>\n<thead>\n<tr>\n<th>Priority</th>\n<th>Linked 12-month objective</th>\n<th>90-day result</th>\n<th>Owner</th>\n<th>Measure</th>\n<th>Review rhythm</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>2.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>3.</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Part 4: Personal leadership commitment</h2>\n<blockquote>\n<p><strong>During the next 90 days, I will strengthen execution by consistently…</strong></p>\n</blockquote>\n<h2>Capstone quality check</h2>\n<table>\n<thead>\n<tr>\n<th>Check</th>\n<th>Yes/Not yet</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Leadership priorities are expressed as observable behaviours.</td>\n<td></td>\n</tr>\n<tr>\n<td>Feedback or evidence will show whether leadership behaviour changes.</td>\n<td></td>\n</tr>\n<tr>\n<td>Culture commitments are supported by team routines or systems.</td>\n<td></td>\n</tr>\n<tr>\n<td>Strategic objectives describe results rather than tasks.</td>\n<td></td>\n</tr>\n<tr>\n<td>Strategies state a chosen approach.</td>\n<td></td>\n</tr>\n<tr>\n<td>Every major action has one accountable owner and a due date.</td>\n<td></td>\n</tr>\n<tr>\n<td>Measures show progress or completion.</td>\n<td></td>\n</tr>\n<tr>\n<td>Dependencies and resource conflicts have been considered.</td>\n<td></td>\n</tr>\n<tr>\n<td>Weekly, monthly, and 90-day reviews are scheduled.</td>\n<td></td>\n</tr>\n<tr>\n<td>The plan identifies what will stop or receive less attention.</td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<h2>Put the learning into action</h2>\n<p>Within the next five business days, hold a 30-minute plan-launch conversation with the people who own or support the 90-day actions. Explain the purpose and priorities, invite evidence about risks and dependencies, confirm ownership and authority, and schedule the first weekly and monthly reviews. Finish by asking each person to state their next action in their own words.</p>",
+          "duration": "15–20 minutes",
+          "estimated_duration": 20,
+          "lesson_type": "text",
+          "completion_type": "manual",
+          "is_required": true,
+          "activity_blocks": []
+        }
+      ],
+      "quiz": {
+        "title": "Lead People, Shape Culture, and Execute the Plan — Final Quiz",
+        "slug": "course-4-final-quiz",
+        "description": "Complete this ten-question assessment after finishing all six course lessons. A score of 80% is required to pass.",
+        "questions": [
+          {
+            "question": "Which set of signals does the course use to analyse leadership impact?",
+            "options": {
+              "a": "Words, values, decisions, and actions",
+              "b": "Job title, office size, clothing, and tenure",
+              "c": "Revenue, tax, inventory, and equipment only",
+              "d": "Personality type only"
+            },
+            "correct": "a",
+            "explanation": "The course examines the leadership signals people experience through words, values, decisions, and actions.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Which is the strongest behavioural evidence of effective listening?",
+            "options": {
+              "a": "The leader checks understanding, summarises the concern, and asks a relevant follow-up question.",
+              "b": "The leader interrupts to complete the speaker’s sentences.",
+              "c": "The leader remains silent but prepares a rebuttal.",
+              "d": "The leader agrees with every statement."
+            },
+            "correct": "a",
+            "explanation": "Listening includes checking meaning and seeking understanding; it does not require automatic agreement.",
+            "review": "Lesson 2"
+          },
+          {
+            "question": "Which leadership response best fits a capable expert completing stable work?",
+            "options": {
+              "a": "Prescribe every minor action and approve every decision.",
+              "b": "Define the outcome and boundaries, provide appropriate authority, and review at agreed checkpoints.",
+              "c": "Provide no objective, support, or review.",
+              "d": "Reassign the work each day."
+            },
+            "correct": "b",
+            "explanation": "Capable people need clear outcomes and boundaries with appropriate autonomy and checkpoints.",
+            "review": "Lesson 1"
+          },
+          {
+            "question": "Which action is most likely to reinforce a constructive culture?",
+            "options": {
+              "a": "Publish values but reward contradictory behaviour.",
+              "b": "Ask for ideas and punish every unsuccessful experiment.",
+              "c": "Avoid difficult issues so that meetings remain pleasant.",
+              "d": "Review one process failure without blame, identify evidence, and update the method."
+            },
+            "correct": "d",
+            "explanation": "A blameless evidence review paired with a process update reinforces learning, accountability, and improvement.",
+            "review": "Lesson 3"
+          },
+          {
+            "question": "Which response best demonstrates emotional self-regulation?",
+            "options": {
+              "a": "Notice the reaction, pause, check assumptions, and choose a proportionate response.",
+              "b": "Ignore every emotion and every concern.",
+              "c": "Reply immediately while angry so that others understand the intensity.",
+              "d": "Agree with the other person regardless of evidence."
+            },
+            "correct": "a",
+            "explanation": "Regulation begins with awareness and a deliberate, proportionate choice of response.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "Which item is a strategy rather than an objective or action?",
+            "options": {
+              "a": "“Increase ideal-customer revenue share from 45% to 60% by year-end.”",
+              "b": "“Focus acquisition and retention on two high-fit segments and strengthen referral partnerships.”",
+              "c": "“Interview five ideal customers by 15 March.”",
+              "d": "“Record the interview notes in the shared folder.”"
+            },
+            "correct": "b",
+            "explanation": "It states the chosen approach. A is the desired result; C and D are actions.",
+            "review": "Lesson 5"
+          },
+          {
+            "question": "Why should each major action have one accountable owner?",
+            "options": {
+              "a": "The owner must perform every contributing task personally.",
+              "b": "It prevents the plan from being measured.",
+              "c": "Other participants should not know about the action.",
+              "d": "One person can coordinate, report, and ensure the commitment is progressed, even when several people contribute."
+            },
+            "correct": "d",
+            "explanation": "One accountable owner creates visible coordination and reporting while allowing shared contribution.",
+            "review": "Lesson 6"
+          },
+          {
+            "question": "What is the main purpose of a monthly priority review?",
+            "options": {
+              "a": "Repeat every task completed during the month without making decisions.",
+              "b": "Examine measures, milestones, resource conflicts, and learning, then decide what must change.",
+              "c": "Replace all weekly action coordination.",
+              "d": "Add new priorities whenever someone has an idea."
+            },
+            "correct": "b",
+            "explanation": "A priority review examines evidence and makes decisions about progress, resources, and adaptation.",
+            "review": "Lesson 6"
+          },
+          {
+            "question": "Scenario: An employee has submitted three reports late. Which opening is most constructive?",
+            "options": {
+              "a": "“You are unreliable and clearly do not care.”",
+              "b": "“Everyone is unhappy with you.”",
+              "c": "“The last three reports arrived two to four days after the agreed date, which delayed customer updates. What is contributing to the delay from your perspective?”",
+              "d": "Say nothing and hope the pattern stops."
+            },
+            "correct": "c",
+            "explanation": "It separates observable facts and impact from character judgement, then invites the other perspective.",
+            "review": "Lesson 4"
+          },
+          {
+            "question": "Scenario: A company plans a major marketing campaign, but the service team is already at full capacity and the onboarding process is inconsistent. What should leaders do before launch?",
+            "options": {
+              "a": "Launch immediately because marketing operates independently.",
+              "b": "Hide the capacity issue from the campaign owner.",
+              "c": "Test plan coherence, address service capacity and onboarding dependencies, and adjust scope or timing before generating demand.",
+              "d": "Remove all measures so the conflict is less visible."
+            },
+            "correct": "c",
+            "explanation": "An integrated plan must account for dependencies so that promised demand can be delivered reliably.",
+            "review": "Lessons 5–6"
+          }
+        ],
+        "pass_mark": 80,
+        "max_attempts": 2,
+        "show_feedback": true,
+        "randomize": false,
+        "duration": "15 minutes",
+        "estimated_duration": 15
+      }
+    }
+  ]
+}
